@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <!-- a purple hat icon from https://icons8.com/icons/set/hat -->
+    <link rel="shortcut icon"
+          href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAACXBIWXMAAAsTAAALEwEAmpwYAAAFO0lEQVR4nO2cW2xURRjHB7Bia5VqCzvf0qbZgqKAIZIiFEuL2AstGE20MVpvUal0Z5ZaTTRGsYJEX1CD+CAmIFa6tTx41ydDjKkoISERMaFoDVUIoEaUUGmx9m+OgrFNL3u2Z3fmbL9f8n/sTs/v+2bO/QjBMAzDMAzDMAzDMAzDMAzDMAzjMU2zcaEi3KkIHyqJHzUBTpREr5I4qCTeUYSGeomrvRpTBZEdIdRqwhZN+PKfcSV+1RJHlES7lmiKTMUMkerUSyzQhMPnpetRoiT2aYKuI2TEM54KokhJvKUIf8YwVo8iPFsjMEmkIjqAFVriTKzy9f/lEH5SEk825uLy0cZpErhAB3G7IuyJZywt0eL8hkglVBBXasJvcQmhAV36h5Z4TxPWqACWrglgbkMQsyLTsEgHcN+5JebYWMdxiiBShTqBNE3YP2YplORIPCRSAS3RaFwmxVWAbmfmCj9TR8hREieNy6S4i/C28DOasM64RBpbIkEsFn7EOXTUEj+bFqjHng+EH9GEVRbIw1ijCH85R1rCbzhnnKblaa8i8ZLwExGJ2calkaez4LivTs5SYeerByUssVz4BUX4xrQw7fUskNgh/IAmXGValk5EJLrDU5EpbMe5tGtcFiUmYYm7he348roPxRYl8b6wmfppKDAtSSeyAITTkZmYLGxFEepMS9KJThBlwlY0oc24IEr4LNgo7AQTnDtXpgXpxOeAsBE9HfMskINkJCyRL2xDSTxiWoxOUiJB3C9sQ0u8a1qMTlYktgnb8ORmOPkjSuKQsAkdQMi0FJ3kPJwDEragCXeYFqKTPwtuFbagJDaZFqLH802alLr7RTFnr7AB59qI81ylBUKQ5JxtzEW6af/CeWzDAhkwlOtN+x9XJ2B6UJxtt2H932lahDaXNhvOgH8YxzOgy6j89ddgVks1ELUsO5YDzZXJycZCXGusAC8U4gnTsqOG8+JCrDVWgJeL8JFpAVHD2bwYHw/n59EALg4HsPDcncJXFGHXvfm4yLMCbCnFYdMCoobzaim+d1yoPAQjQdykCI9rQrPzbJTzXOmA/YbEbuEl28vRa1pANMnZVtaHdfNP4cGCY1iR3Ylll3b0x/wUuMRznsl/sxJkWkY0wdlc0ovH5p7EXXlHUZZ1CPPS9qFAfI6QaP8vMyfsjvmoKUKo8KwAry3BA6YFRT3KG+X9eH5BN1bPOIGVOZ0oyjiAWRP3DBA9UlYFemMpwFlnn+BdAUrQmqpdHXKZ2uzfYzlnaBdesvUGdJiWGR0h2wd19SKXXe0mt2SdiGUGbPC0AM0V6LGtq2tzj+LGKd50tZtUZHYl94Gu1grkmRD9enk/NhR2o64g8V3tJsXpHaMtP72erv+tVViZSNEtVcCmYrNd7Sbz074arQCfCS9pqcLaVO/qkIs4/++IBSCs97oAbane1SGXWS37hi9CAMs8LUC0GgdHOwLxe1eHXOaenNPDLT89nt663FmD9JYq9I2Hrg65yG2X/TLc8vOpJ+Ib8pEVJhTXTT+1tTq7E9el78cVE78wvuEhS1J1yZHhCvCMK9HO+7DhAOZoiRrnj51X9TWh8/wP3jzluPGNDVmY0ozvhi5AAEtdFcA5Zh1pj16Z2WV8Y0MWpnDy10Nd/Tzj+vr/aGd0JRnfGt/YkIWZM2nvUMvPLlfyYykABzE7UBJPcwHIaNMs4QKQGfnOBwbjeqWVlxh4UwSJT1zL5wLAu1kg8VR8Bfj3k74cOTYHvv3WHMMwDMMwDMMwDMMwDMMwDMMwDMMwDCO84m+CMUO4LUeO0wAAAABJRU5ErkJggg==">
+    <title>Highlight nodes for /home/peterwsl/code/temp/autofixer_alt/autofixer/consumers/analyzer/tests/assets/yaml/gh_actions_shell_injection/from_dataset/sourcenetwork_defradb/semgrep_report.json</title>
+</head>
+<style>
+    body {
+        position: relative;
+        font-family: monospace;
+    }
+
+    .issue-info {
+        margin-top: 10px;
+        padding-bottom: 10px;
+    }
+
+    .sast-node {
+        border: 2px dashed;
+        border-radius: 5px;
+    }
+
+    .sast-node sup {
+        user-select: none;
+    }
+
+    .file-code {
+        border-left: 1px solid blue;
+        padding-left: 10px;
+        margin-left: 5px;
+        display: none;
+        max-height: 500px;
+        overflow-y: scroll;
+    }
+
+    .file-code.visible {
+        display: block;
+    }
+
+    .file-title {
+        cursor: pointer;
+    }
+
+    .unselectable {
+        user-select: none;
+    }
+
+    .tip {
+        position: fixed;
+        border: 1px solid greenyellow;
+        width: 500px;
+        padding: 20px 25px;
+        top: 10px;
+        right: 10px;
+        background: white;
+        animation: fadeOut 5s forwards 2s;
+    }
+
+    @keyframes fadeOut {
+        0% {
+            visibility: visible;
+            opacity: 1;
+        }
+        100% {
+            visibility: hidden;
+            opacity: 0;
+        }
+    }
+
+    table {
+        border-collapse: collapse;
+        font-family: Tahoma, Geneva, sans-serif;
+    }
+    table td {
+        padding: 10px;
+    }
+    table thead td {
+        background-color: #54585d;
+        color: #ffffff;
+        font-weight: bold;
+        font-size: 13px;
+        border: 1px solid #54585d;
+    }
+    table tbody td {
+        color: #636363;
+        border: 1px solid #dddfe1;
+    }
+    table tbody tr {
+        background-color: #f9fafb;
+    }
+    table tbody tr:nth-child(odd) {
+        background-color: #ffffff;
+    }
+    .summary {
+        text-align: left;
+        padding: 8px 0px 15px 10px;
+    }
+</style>
+<div class="tip">
+    Use "A" and "D" keys to navigate between nodes within a file.
+</div>
+<div id="nodeTip"></div>
+<div class="issue-info">
+    SAST provider: SEMGREP<br/>
+    Report path: /home/peterwsl/code/temp/autofixer_alt/autofixer/consumers/analyzer/tests/assets/yaml/gh_actions_shell_injection/from_dataset/sourcenetwork_defradb/semgrep_report.json<br/>
+    Code path: /home/peterwsl/code/temp/autofixer_alt/autofixer/consumers/analyzer/tests/assets/yaml/gh_actions_shell_injection/from_dataset/sourcenetwork_defradb/source<br/>
+    Git remote: None<br/>
+    Git branch: None<br/>
+    Git commit: None<br/>
+    Created: 2026-01-28 12:54:32.560447<br/>
+</div>
+<table>
+    <thead>
+        <tr>
+            <td>Vulnerability</td>
+            <td>Total Issues</td>
+            <td>Supported</td>
+            
+        </tr>
+    </thead>
+
+
+
+
+
+    <tbody>
+
+        <tr>
+            <td>trailofbits/go.string-to-int-signedness-cast.string-to-int-signedness-cast (warning)</td>
+            <td>6</td>
+            <td>False</td>
+            
+        </tr>
+    
+
+        <tr>
+            <td>yaml/github-actions.security.run-shell-injection.run-shell-injection (error)</td>
+            <td>3</td>
+            <td>True</td>
+            
+        </tr>
+    
+
+        <tr>
+            <td>go/lang.security.audit.xss.no-fprintf-to-responsewriter.no-fprintf-to-responsewriter (warning)</td>
+            <td>2</td>
+            <td>False</td>
+            
+        </tr>
+    
+
+        <tr>
+            <td>yaml/github-actions.security.github-script-injection.github-script-injection (error)</td>
+            <td>1</td>
+            <td>False</td>
+            
+        </tr>
+    
+
+        <tr>
+            <td>trailofbits/go.invalid-usage-of-modified-variable.invalid-usage-of-modified-variable (warning)</td>
+            <td>1</td>
+            <td>False</td>
+            
+        </tr>
+    
+
+        <tr>
+            <td>yaml/docker-compose.security.no-new-privileges.no-new-privileges (warning)</td>
+            <td>1</td>
+            <td>True</td>
+            
+        </tr>
+    
+
+        <tr>
+            <td>yaml/docker-compose.security.writable-filesystem-service.writable-filesystem-service (warning)</td>
+            <td>1</td>
+            <td>True</td>
+            
+        </tr>
+    
+
+        <tr>
+            <th class="summary">Summary</th>
+            <th class="summary">15</th>
+            <th class="summary">&nbsp;</th>
+            
+        </tr>
+    </tbody>
+</table>
+
+    
+    <div class="issue-info">
+        👉 [0] yaml/github-actions.security.github-script-injection.github-script-injection
+        (error)
+        - 1 nodes
+        
+            > YAML
+        
+        
+        
+            > HIGH
+        
+    </div>
+    <div class="file">
+        <div class="file-title">⚙️ Raw issue JSON</div>
+        <pre class="file-code" data-file-name="raw_issue_0"></pre>
+    </div>
+    
+    
+        <div class="file">
+            <div class="file-title">📁 .github/workflows/combine-bot-prs.yml</div>
+            <pre class="file-code" data-file-name=".github/workflows/combine-bot-prs.yml" data-issue-index="0"></pre>
+        </div>
+    
+
+    
+    <div class="issue-info">
+        👉 [1] yaml/github-actions.security.run-shell-injection.run-shell-injection
+        (error)
+        - 1 nodes
+        
+            > YAML
+        
+        
+            > GH_ACTIONS_SHELL_INJECTION
+        
+        
+            > HIGH
+        
+    </div>
+    <div class="file">
+        <div class="file-title">⚙️ Raw issue JSON</div>
+        <pre class="file-code" data-file-name="raw_issue_1"></pre>
+    </div>
+    
+    
+        <div class="file">
+            <div class="file-title">📁 .github/workflows/release.yml</div>
+            <pre class="file-code" data-file-name=".github/workflows/release.yml" data-issue-index="1"></pre>
+        </div>
+    
+
+    
+    <div class="issue-info">
+        👉 [2] yaml/github-actions.security.run-shell-injection.run-shell-injection
+        (error)
+        - 1 nodes
+        
+            > YAML
+        
+        
+            > GH_ACTIONS_SHELL_INJECTION
+        
+        
+            > HIGH
+        
+    </div>
+    <div class="file">
+        <div class="file-title">⚙️ Raw issue JSON</div>
+        <pre class="file-code" data-file-name="raw_issue_2"></pre>
+    </div>
+    
+    
+        <div class="file">
+            <div class="file-title">📁 .github/workflows/release.yml</div>
+            <pre class="file-code" data-file-name=".github/workflows/release.yml" data-issue-index="2"></pre>
+        </div>
+    
+
+    
+    <div class="issue-info">
+        👉 [3] yaml/github-actions.security.run-shell-injection.run-shell-injection
+        (error)
+        - 1 nodes
+        
+            > YAML
+        
+        
+            > GH_ACTIONS_SHELL_INJECTION
+        
+        
+            > HIGH
+        
+    </div>
+    <div class="file">
+        <div class="file-title">⚙️ Raw issue JSON</div>
+        <pre class="file-code" data-file-name="raw_issue_3"></pre>
+    </div>
+    
+    
+        <div class="file">
+            <div class="file-title">📁 .github/workflows/validate-title.yml</div>
+            <pre class="file-code" data-file-name=".github/workflows/validate-title.yml" data-issue-index="3"></pre>
+        </div>
+    
+
+    
+    <div class="issue-info">
+        👉 [4] trailofbits/go.string-to-int-signedness-cast.string-to-int-signedness-cast
+        (warning)
+        - 1 nodes
+        
+            > GO
+        
+        
+        
+            > MEDIUM
+        
+    </div>
+    <div class="file">
+        <div class="file-title">⚙️ Raw issue JSON</div>
+        <pre class="file-code" data-file-name="raw_issue_4"></pre>
+    </div>
+    
+    
+        <div class="file">
+            <div class="file-title">📁 cli/lens_set_registry.go</div>
+            <pre class="file-code" data-file-name="cli/lens_set_registry.go" data-issue-index="4"></pre>
+        </div>
+    
+
+    
+    <div class="issue-info">
+        👉 [5] go/lang.security.audit.xss.no-fprintf-to-responsewriter.no-fprintf-to-responsewriter
+        (warning)
+        - 1 nodes
+        
+            > GO
+        
+        
+        
+            > MEDIUM
+        
+    </div>
+    <div class="file">
+        <div class="file-title">⚙️ Raw issue JSON</div>
+        <pre class="file-code" data-file-name="raw_issue_5"></pre>
+    </div>
+    
+    
+        <div class="file">
+            <div class="file-title">📁 http/handler_collection.go</div>
+            <pre class="file-code" data-file-name="http/handler_collection.go" data-issue-index="5"></pre>
+        </div>
+    
+
+    
+    <div class="issue-info">
+        👉 [6] go/lang.security.audit.xss.no-fprintf-to-responsewriter.no-fprintf-to-responsewriter
+        (warning)
+        - 1 nodes
+        
+            > GO
+        
+        
+        
+            > MEDIUM
+        
+    </div>
+    <div class="file">
+        <div class="file-title">⚙️ Raw issue JSON</div>
+        <pre class="file-code" data-file-name="raw_issue_6"></pre>
+    </div>
+    
+    
+        <div class="file">
+            <div class="file-title">📁 http/handler_store.go</div>
+            <pre class="file-code" data-file-name="http/handler_store.go" data-issue-index="6"></pre>
+        </div>
+    
+
+    
+    <div class="issue-info">
+        👉 [7] trailofbits/go.invalid-usage-of-modified-variable.invalid-usage-of-modified-variable
+        (warning)
+        - 1 nodes
+        
+            > GO
+        
+        
+        
+            > MEDIUM
+        
+    </div>
+    <div class="file">
+        <div class="file-title">⚙️ Raw issue JSON</div>
+        <pre class="file-code" data-file-name="raw_issue_7"></pre>
+    </div>
+    
+    
+        <div class="file">
+            <div class="file-title">📁 internal/db/collection_index.go</div>
+            <pre class="file-code" data-file-name="internal/db/collection_index.go" data-issue-index="7"></pre>
+        </div>
+    
+
+    
+    <div class="issue-info">
+        👉 [8] trailofbits/go.string-to-int-signedness-cast.string-to-int-signedness-cast
+        (warning)
+        - 1 nodes
+        
+            > GO
+        
+        
+        
+            > MEDIUM
+        
+    </div>
+    <div class="file">
+        <div class="file-title">⚙️ Raw issue JSON</div>
+        <pre class="file-code" data-file-name="raw_issue_8"></pre>
+    </div>
+    
+    
+        <div class="file">
+            <div class="file-title">📁 internal/keys/datastore_doc.go</div>
+            <pre class="file-code" data-file-name="internal/keys/datastore_doc.go" data-issue-index="8"></pre>
+        </div>
+    
+
+    
+    <div class="issue-info">
+        👉 [9] trailofbits/go.string-to-int-signedness-cast.string-to-int-signedness-cast
+        (warning)
+        - 1 nodes
+        
+            > GO
+        
+        
+        
+            > MEDIUM
+        
+    </div>
+    <div class="file">
+        <div class="file-title">⚙️ Raw issue JSON</div>
+        <pre class="file-code" data-file-name="raw_issue_9"></pre>
+    </div>
+    
+    
+        <div class="file">
+            <div class="file-title">📁 internal/keys/headstore_collection.go</div>
+            <pre class="file-code" data-file-name="internal/keys/headstore_collection.go" data-issue-index="9"></pre>
+        </div>
+    
+
+    
+    <div class="issue-info">
+        👉 [10] trailofbits/go.string-to-int-signedness-cast.string-to-int-signedness-cast
+        (warning)
+        - 1 nodes
+        
+            > GO
+        
+        
+        
+            > MEDIUM
+        
+    </div>
+    <div class="file">
+        <div class="file-title">⚙️ Raw issue JSON</div>
+        <pre class="file-code" data-file-name="raw_issue_10"></pre>
+    </div>
+    
+    
+        <div class="file">
+            <div class="file-title">📁 internal/keys/systemstore_collection_root.go</div>
+            <pre class="file-code" data-file-name="internal/keys/systemstore_collection_root.go" data-issue-index="10"></pre>
+        </div>
+    
+
+    
+    <div class="issue-info">
+        👉 [11] trailofbits/go.string-to-int-signedness-cast.string-to-int-signedness-cast
+        (warning)
+        - 1 nodes
+        
+            > GO
+        
+        
+        
+            > MEDIUM
+        
+    </div>
+    <div class="file">
+        <div class="file-title">⚙️ Raw issue JSON</div>
+        <pre class="file-code" data-file-name="raw_issue_11"></pre>
+    </div>
+    
+    
+        <div class="file">
+            <div class="file-title">📁 internal/keys/systemstore_collection_root.go</div>
+            <pre class="file-code" data-file-name="internal/keys/systemstore_collection_root.go" data-issue-index="11"></pre>
+        </div>
+    
+
+    
+    <div class="issue-info">
+        👉 [12] trailofbits/go.string-to-int-signedness-cast.string-to-int-signedness-cast
+        (warning)
+        - 1 nodes
+        
+            > GO
+        
+        
+        
+            > MEDIUM
+        
+    </div>
+    <div class="file">
+        <div class="file-title">⚙️ Raw issue JSON</div>
+        <pre class="file-code" data-file-name="raw_issue_12"></pre>
+    </div>
+    
+    
+        <div class="file">
+            <div class="file-title">📁 internal/keys/systemstore_collection_schema.go</div>
+            <pre class="file-code" data-file-name="internal/keys/systemstore_collection_schema.go" data-issue-index="12"></pre>
+        </div>
+    
+
+    
+    <div class="issue-info">
+        👉 [13] yaml/docker-compose.security.no-new-privileges.no-new-privileges
+        (warning)
+        - 1 nodes
+        
+            > YAML
+        
+        
+            > NO_NEW_PRIVILEGES
+        
+        
+            > MEDIUM
+        
+    </div>
+    <div class="file">
+        <div class="file-title">⚙️ Raw issue JSON</div>
+        <pre class="file-code" data-file-name="raw_issue_13"></pre>
+    </div>
+    
+    
+        <div class="file">
+            <div class="file-title">📁 tools/cloud/akash/deploy.yaml</div>
+            <pre class="file-code" data-file-name="tools/cloud/akash/deploy.yaml" data-issue-index="13"></pre>
+        </div>
+    
+
+    
+    <div class="issue-info">
+        👉 [14] yaml/docker-compose.security.writable-filesystem-service.writable-filesystem-service
+        (warning)
+        - 1 nodes
+        
+            > YAML
+        
+        
+            > WRITABLE_FILESYSTEM_SERVICE
+        
+        
+            > MEDIUM
+        
+    </div>
+    <div class="file">
+        <div class="file-title">⚙️ Raw issue JSON</div>
+        <pre class="file-code" data-file-name="raw_issue_14"></pre>
+    </div>
+    
+    
+        <div class="file">
+            <div class="file-title">📁 tools/cloud/akash/deploy.yaml</div>
+            <pre class="file-code" data-file-name="tools/cloud/akash/deploy.yaml" data-issue-index="14"></pre>
+        </div>
+    
+
+
+<script>
+    const fileContent = {"raw_issue_0":"{\n  \"fingerprints\": {\n    \"matchBasedId/v1\": \"requires login\"\n  },\n  \"locations\": [\n    {\n      \"physicalLocation\": {\n        \"artifactLocation\": {\n          \"uri\": \".github/workflows/combine-bot-prs.yml\",\n          \"uriBaseId\": \"%SRCROOT%\"\n        },\n        \"region\": {\n          \"endColumn\": 17,\n          \"endLine\": 171,\n          \"snippet\": {\n            \"text\": \"          script: |\\n            const pulls = await github.paginate('GET /repos/:owner/:repo/pulls', {\\n              owner: context.repo.owner,\\n              repo: context.repo.repo\\n            });\\n            let branchesAndPRStrings = [];\\n            let baseBranch = null;\\n            let baseBranchSHA = null;\\n            for (const pull of pulls) {\\n              const branch = pull['head']['ref'];\\n              console.log('Pull for branch: ' + branch);\\n              if (branch.startsWith('${{ github.event.inputs.branchPrefix }}')) {\\n                console.log('Branch matched prefix: ' + branch);\\n                let statusOK = true;\\n                if (${{ github.event.inputs.mustBeGreen }}) {\\n                  console.log('Checking green status: ' + branch);\\n                  const stateQuery = `query($owner: String!, $repo: String!, $pull_number: Int!) {\\n                    repository(owner: $owner, name: $repo) {\\n                      pullRequest(number:$pull_number) {\\n                        commits(last: 1) {\\n                          nodes {\\n                            commit {\\n                              statusCheckRollup {\\n                                state\\n                              }\\n                            }\\n                          }\\n                        }\\n                      }\\n                    }\\n                  }`\\n                  const vars = {\\n                    owner: context.repo.owner,\\n                    repo: context.repo.repo,\\n                    pull_number: pull['number']\\n                  };\\n                  const result = await github.graphql(stateQuery, vars);\\n                  const [{ commit }] = result.repository.pullRequest.commits.nodes;\\n                  const state = commit.statusCheckRollup.state\\n                  console.log('Validating status: ' + state);\\n                  if (state != 'SUCCESS') {\\n                    console.log('Discarding ' + branch + ' with status ' + state);\\n                    statusOK = false;\\n                  }\\n                }\\n                console.log('Checking labels: ' + branch);\\n                const labels = pull['labels'];\\n                for (const label of labels) {\\n                  const labelName = label['name'];\\n                  console.log('Checking label: ' + labelName);\\n                  if (labelName == '${{ github.event.inputs.ignoreLabel }}') {\\n                    console.log('Discarding ' + branch + ' with label ' + labelName);\\n                    statusOK = false;\\n                  }\\n                }\\n                if (statusOK) {\\n                  console.log('Adding branch to array: ' + branch);\\n                  const prString = '#' + pull['number'] + ' ' + pull['title'];\\n                  branchesAndPRStrings.push({\\n                    branch,\\n                    prString\\n                  });\\n                  baseBranch = pull['base']['ref'];\\n                  baseBranchSHA = pull['base']['sha'];\\n                }\\n              }\\n            }\\n            if (branchesAndPRStrings.length == 0) {\\n              core.setFailed('No PRs/branches matched criteria');\\n              return;\\n            }\\n            try {\\n              await github.rest.git.createRef({\\n                owner: context.repo.owner,\\n                repo: context.repo.repo,\\n                ref: 'refs/heads/' + '${{ github.event.inputs.combineBranchName }}',\\n                sha: baseBranchSHA\\n              });\\n            } catch (error) {\\n              console.log(error);\\n              core.setFailed('Failed to create combined branch - maybe a branch by that name already exists?');\\n              return;\\n            }\\n\\n            let combinedPRs = [];\\n            let mergeFailedPRs = [];\\n            for (const { branch, prString } of branchesAndPRStrings) {\\n              try {\\n                await github.rest.repos.merge({\\n                  owner: context.repo.owner,\\n                  repo: context.repo.repo,\\n                  base: '${{ github.event.inputs.combineBranchName }}',\\n                  head: branch,\\n                });\\n                console.log('Merged branch ' + branch);\\n                combinedPRs.push(prString);\\n              } catch (error) {\\n                console.log('Failed to merge branch ' + branch);\\n                mergeFailedPRs.push(prString);\\n              }\\n            }\\n\\n            console.log('Creating combined PR');\\n            const combinedPRsString = combinedPRs.join('\\\\n');\\n            let body = '✅ This PR was created by combining the following PRs:\\\\n' + combinedPRsString;\\n            if (mergeFailedPRs.length > 0) {\\n              const mergeFailedPRsString = mergeFailedPRs.join('\\\\n');\\n              body += '\\\\n\\\\n⚠️ The following PRs were left out due to merge conflicts:\\\\n' + mergeFailedPRsString\\n            }\\n            await github.rest.pulls.create({\\n              owner: context.repo.owner,\\n              repo: context.repo.repo,\\n              title: 'bot: Update dependencies (bulk dependabot PRs) ${CURRENT_DATE}',\\n              head: '${{ github.event.inputs.combineBranchName }}',\\n              base: baseBranch,\\n              body: body\\n            });\"\n          },\n          \"startColumn\": 11,\n          \"startLine\": 55\n        }\n      }\n    }\n  ],\n  \"message\": {\n    \"text\": \"Using variable interpolation `${{...}}` with `github` context data in a `actions/github-script`'s `script:` step could allow an attacker to inject their own code into the runner. This would allow them to steal secrets and code. `github` context data can have arbitrary user input and should be treated as untrusted. Instead, use an intermediate environment variable with `env:` to store the data and use the environment variable in the `run:` script. Be sure to use double-quotes the environment variable, like this: \\\"$ENVVAR\\\".\"\n  },\n  \"properties\": {},\n  \"ruleId\": \"yaml.github-actions.security.github-script-injection.github-script-injection\",\n  \"id\": \"0\",\n  \"level\": \"error\"\n}",".github/workflows/combine-bot-prs.yml":"# Copyright 2023 Democratized Data Foundation\n#\n# Use of this software is governed by the Business Source License\n# included in the file licenses/BSL.txt.\n#\n# As of the Change Date specified in that file, in accordance with\n# the Business Source License, use of this software will be governed\n# by the Apache License, Version 2.0, included in the file\n# licenses/APL.txt.\n\nname: Combine Bot PRs Workflow\n\n# Triggered manually with the following configuration options to combine dependabot PRs.\n\non:\n  workflow_dispatch:\n    inputs:\n\n      branchPrefix:\n        description: 'Branch prefix to find combinable PRs based on, eg: dependabot/npm_and_yarn/playground'\n        required: true\n        default: 'dependabot'\n\n      mustBeGreen:\n        description: 'Only combine PRs that are green (status is success). Keep false if repo does not run checks'\n        type: boolean\n        required: true\n        default: false\n\n      combineBranchName:\n        description: 'Name of the branch to combine PRs into'\n        required: true\n        default: 'combined-bot-prs-branch'\n\n      ignoreLabel:\n        description: 'Exclude PRs with this label'\n        required: true\n        default: 'DO NOT MERGE'\n\njobs:\n  combine-bot-prs:\n    name: Combine bot prs job\n\n    runs-on: ubuntu-latest\n\n    steps:\n      - name: Set current date as env variable\n        run: echo \"CURRENT_DATE=$(date +'%d-%m-%Y')\" >> ${GITHUB_ENV}\n\n      - name: Create combined pr\n        id: create-combined-pr\n        uses: actions/github-script@v7\n        with:\n          github-token: ${{ secrets.GITHUB_TOKEN }}\n          script: |\n            const pulls = await github.paginate('GET /repos/:owner/:repo/pulls', {\n              owner: context.repo.owner,\n              repo: context.repo.repo\n            });\n            let branchesAndPRStrings = [];\n            let baseBranch = null;\n            let baseBranchSHA = null;\n            for (const pull of pulls) {\n              const branch = pull['head']['ref'];\n              console.log('Pull for branch: ' + branch);\n              if (branch.startsWith('${{ github.event.inputs.branchPrefix }}')) {\n                console.log('Branch matched prefix: ' + branch);\n                let statusOK = true;\n                if (${{ github.event.inputs.mustBeGreen }}) {\n                  console.log('Checking green status: ' + branch);\n                  const stateQuery = `query($owner: String!, $repo: String!, $pull_number: Int!) {\n                    repository(owner: $owner, name: $repo) {\n                      pullRequest(number:$pull_number) {\n                        commits(last: 1) {\n                          nodes {\n                            commit {\n                              statusCheckRollup {\n                                state\n                              }\n                            }\n                          }\n                        }\n                      }\n                    }\n                  }`\n                  const vars = {\n                    owner: context.repo.owner,\n                    repo: context.repo.repo,\n                    pull_number: pull['number']\n                  };\n                  const result = await github.graphql(stateQuery, vars);\n                  const [{ commit }] = result.repository.pullRequest.commits.nodes;\n                  const state = commit.statusCheckRollup.state\n                  console.log('Validating status: ' + state);\n                  if (state != 'SUCCESS') {\n                    console.log('Discarding ' + branch + ' with status ' + state);\n                    statusOK = false;\n                  }\n                }\n                console.log('Checking labels: ' + branch);\n                const labels = pull['labels'];\n                for (const label of labels) {\n                  const labelName = label['name'];\n                  console.log('Checking label: ' + labelName);\n                  if (labelName == '${{ github.event.inputs.ignoreLabel }}') {\n                    console.log('Discarding ' + branch + ' with label ' + labelName);\n                    statusOK = false;\n                  }\n                }\n                if (statusOK) {\n                  console.log('Adding branch to array: ' + branch);\n                  const prString = '#' + pull['number'] + ' ' + pull['title'];\n                  branchesAndPRStrings.push({\n                    branch,\n                    prString\n                  });\n                  baseBranch = pull['base']['ref'];\n                  baseBranchSHA = pull['base']['sha'];\n                }\n              }\n            }\n            if (branchesAndPRStrings.length == 0) {\n              core.setFailed('No PRs/branches matched criteria');\n              return;\n            }\n            try {\n              await github.rest.git.createRef({\n                owner: context.repo.owner,\n                repo: context.repo.repo,\n                ref: 'refs/heads/' + '${{ github.event.inputs.combineBranchName }}',\n                sha: baseBranchSHA\n              });\n            } catch (error) {\n              console.log(error);\n              core.setFailed('Failed to create combined branch - maybe a branch by that name already exists?');\n              return;\n            }\n\n            let combinedPRs = [];\n            let mergeFailedPRs = [];\n            for (const { branch, prString } of branchesAndPRStrings) {\n              try {\n                await github.rest.repos.merge({\n                  owner: context.repo.owner,\n                  repo: context.repo.repo,\n                  base: '${{ github.event.inputs.combineBranchName }}',\n                  head: branch,\n                });\n                console.log('Merged branch ' + branch);\n                combinedPRs.push(prString);\n              } catch (error) {\n                console.log('Failed to merge branch ' + branch);\n                mergeFailedPRs.push(prString);\n              }\n            }\n\n            console.log('Creating combined PR');\n            const combinedPRsString = combinedPRs.join('\\n');\n            let body = '✅ This PR was created by combining the following PRs:\\n' + combinedPRsString;\n            if (mergeFailedPRs.length > 0) {\n              const mergeFailedPRsString = mergeFailedPRs.join('\\n');\n              body += '\\n\\n⚠️ The following PRs were left out due to merge conflicts:\\n' + mergeFailedPRsString\n            }\n            await github.rest.pulls.create({\n              owner: context.repo.owner,\n              repo: context.repo.repo,\n              title: 'bot: Update dependencies (bulk dependabot PRs) ${CURRENT_DATE}',\n              head: '${{ github.event.inputs.combineBranchName }}',\n              base: baseBranch,\n              body: body\n            });\n","raw_issue_1":"{\n  \"fingerprints\": {\n    \"matchBasedId/v1\": \"requires login\"\n  },\n  \"locations\": [\n    {\n      \"physicalLocation\": {\n        \"artifactLocation\": {\n          \"uri\": \".github/workflows/release.yml\",\n          \"uriBaseId\": \"%SRCROOT%\"\n        },\n        \"region\": {\n          \"endColumn\": 53,\n          \"endLine\": 46,\n          \"snippet\": {\n            \"text\": \"        run: git tag v${{ github.event.inputs.tag }}\"\n          },\n          \"startColumn\": 9,\n          \"startLine\": 46\n        }\n      }\n    }\n  ],\n  \"message\": {\n    \"text\": \"Using variable interpolation `${{...}}` with `github` context data in a `run:` step could allow an attacker to inject their own code into the runner. This would allow them to steal secrets and code. `github` context data can have arbitrary user input and should be treated as untrusted. Instead, use an intermediate environment variable with `env:` to store the data and use the environment variable in the `run:` script. Be sure to use double-quotes the environment variable, like this: \\\"$ENVVAR\\\".\"\n  },\n  \"properties\": {},\n  \"ruleId\": \"yaml.github-actions.security.run-shell-injection.run-shell-injection\",\n  \"id\": \"1\",\n  \"level\": \"error\"\n}",".github/workflows/release.yml":"# Copyright 2023 Democratized Data Foundation\n#\n# Use of this software is governed by the Business Source License\n# included in the file licenses/BSL.txt.\n#\n# As of the Change Date specified in that file, in accordance with\n# the Business Source License, use of this software will be governed\n# by the Apache License, Version 2.0, included in the file\n# licenses/APL.txt.\n\nname: Release workflow\n\non:\n  workflow_dispatch:\n    inputs:\n      tag:\n        description: 'New tag name'\n        required: true\n\npermissions:\n  contents: write\n  packages: write\n  issues: write\n\njobs:\n  prepare:\n    strategy:\n      matrix:\n        os: [ubuntu-latest, macos-latest, windows-latest]\n    runs-on: ${{ matrix.os }}\n\n    steps:\n      - name: Checkout code into the directory\n        uses: actions/checkout@v4\n        with:\n          fetch-depth: 0\n\n      - name: Setup Go environment explicitly\n        uses: actions/setup-go@v5\n        with:\n          go-version-file: 'go.mod'\n          check-latest: true\n          cache: false\n\n      - name: Apply tag\n        run: git tag v${{ github.event.inputs.tag }}\n\n      - name: Build modules\n        run: make deps:modules\n\n      - name: Run command to get SHA environment\n        shell: bash\n        run: echo \"sha_short=$(git rev-parse --short HEAD)\" >> ${GITHUB_ENV}\n\n      - name: Run GoReleaser\n        uses: goreleaser/goreleaser-action@v6\n        with:\n          distribution: goreleaser-pro\n          version: 2.6.1\n          args: release --clean --split ${{ env.flags }}\n        env:\n          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}\n          GITHUB_REPOSITORY: ${{ github.repository }}\n          GORELEASER_KEY: ${{ secrets.GORELEASER_KEY }}\n\n      - name: Save cache on Linux\n        if: matrix.os == 'ubuntu-latest'\n        uses: actions/cache/save@v4\n        with:\n          path: dist/linux_amd64\n          key: linux-${{ env.sha_short }}\n\n      - name: Save cache on MacOS\n        if: matrix.os == 'macos-latest'\n        uses: actions/cache/save@v4\n        with:\n          path: dist/darwin_arm64\n          key: darwin-${{ env.sha_short }}\n\n      - name: Save cache on Windows\n        if: matrix.os == 'windows-latest'\n        uses: actions/cache/save@v4\n        with:\n          path: dist/windows_amd64\n          key: windows-${{ env.sha_short }}\n          enableCrossOsArchive: true\n\n  release:\n    runs-on: ubuntu-latest\n    needs: prepare\n    steps:\n      - name: Checkout code into the directory\n        uses: actions/checkout@v4\n        with:\n          fetch-depth: 0\n\n      - name: Apply tag\n        run: git tag v${{ github.event.inputs.tag }}\n\n      - name: Setup Go environment explicitly\n        uses: actions/setup-go@v5\n        with:\n          go-version-file: 'go.mod'\n          check-latest: true\n          cache: false\n\n      - name: Run command to get SHA environment\n        shell: bash\n        run: echo \"sha_short=$(git rev-parse --short HEAD)\" >> ${GITHUB_ENV}\n\n      # Restore the cashes that were prepared for all OS\n      - name: Restore from cache on Linux\n        id: restore-linux\n        uses: actions/cache/restore@v4\n        with:\n          path: dist/linux_amd64\n          key: linux-${{ env.sha_short }}\n          fail-on-cache-miss: true\n\n      - name: Save from cache on MacOS\n        id: restore-macos\n        uses: actions/cache/restore@v4\n        with:\n          path: dist/darwin_arm64\n          key: darwin-${{ env.sha_short }}\n          fail-on-cache-miss: true\n\n      - name: Restore from cache on Windows\n        id: restore-windows\n        uses: actions/cache/restore@v4\n        with:\n          path: dist/windows_amd64\n          key: windows-${{ env.sha_short }}\n          fail-on-cache-miss: true\n          enableCrossOsArchive: true\n\n      # Technically the following should never happen as we are using the `fail-on-cache-miss=true`\n      # so it would fail before reaching here, but leaving for now incase the option is removed.\n      - name: Exit if failed to restore cache for any OS\n        if: |\n          steps.restore-linux.outputs.cache-hit != 'true' ||\n          steps.restore-macos.outputs.cache-hit != 'true' ||\n          steps.restore-windows.outputs.cache-hit != 'true'\n        run: exit 1\n\n      - name: Do the release, only if all OS caches were restored\n        uses: goreleaser/goreleaser-action@v6\n        with:\n          distribution: goreleaser-pro\n          version: 2.3.2\n          args: continue --merge\n        env:\n          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}\n          GITHUB_REPOSITORY: ${{ github.repository }}\n          GORELEASER_KEY: ${{ secrets.GORELEASER_KEY }}\n\n  docker-build-push:\n    name: Build and push Docker image\n    runs-on: ubuntu-latest\n    steps:\n      - name: Checkout code into the directory\n        uses: actions/checkout@v4\n        with:\n          fetch-depth: 0\n\n      - name: Set up QEMU\n        uses: docker/setup-qemu-action@v3\n\n      - name: Set up Docker Buildx\n        uses: docker/setup-buildx-action@v3\n\n      - name: Login to Docker Hub\n        uses: docker/login-action@v3\n        with:\n          username: ${{ secrets.DOCKER_USERNAME }}\n          password: ${{ secrets.DOCKER_PASSWORD }}\n\n      - name: Login to GitHub Container Registry\n        uses: docker/login-action@v3\n        with:\n          registry: ghcr.io\n          username: ${{ github.actor }}\n          password: ${{ secrets.GITHUB_TOKEN }}\n\n      - name: Build and push\n        uses: docker/build-push-action@v6\n        with:\n          context: .\n          file: tools/defradb.containerfile\n          platforms: linux/amd64,linux/arm64\n          push: true\n          tags: |\n            ${{ github.repository_owner }}/defradb:latest\n            ${{ github.repository_owner }}/defradb:${{ github.event.inputs.tag }}\n            ghcr.io/${{ github.repository_owner }}/defradb:latest\n            ghcr.io/${{ github.repository_owner }}/defradb:${{ github.event.inputs.tag }}\n\n  pull-docker-image:\n    name: Pull docker image job\n    runs-on: ubuntu-latest\n    needs: docker-build-push\n\n    strategy:\n      fail-fast: false\n      matrix:\n        image_tag:\n          - ${{ github.repository_owner }}/defradb:latest\n          - ghcr.io/${{ github.repository_owner }}/defradb:latest\n\n    steps:\n      - name: Log in to Docker Hub\n        uses: docker/login-action@v3\n        with:\n          username: ${{ secrets.DOCKER_USERNAME }}\n          password: ${{ secrets.DOCKER_PASSWORD }}\n\n      - name: Pull Docker image\n        run: docker pull ${{ matrix.image_tag }}\n\n      - name: Test Docker image\n        run: docker run --rm ${{ matrix.image_tag }}\n","raw_issue_2":"{\n  \"fingerprints\": {\n    \"matchBasedId/v1\": \"requires login\"\n  },\n  \"locations\": [\n    {\n      \"physicalLocation\": {\n        \"artifactLocation\": {\n          \"uri\": \".github/workflows/release.yml\",\n          \"uriBaseId\": \"%SRCROOT%\"\n        },\n        \"region\": {\n          \"endColumn\": 53,\n          \"endLine\": 98,\n          \"snippet\": {\n            \"text\": \"        run: git tag v${{ github.event.inputs.tag }}\"\n          },\n          \"startColumn\": 9,\n          \"startLine\": 98\n        }\n      }\n    }\n  ],\n  \"message\": {\n    \"text\": \"Using variable interpolation `${{...}}` with `github` context data in a `run:` step could allow an attacker to inject their own code into the runner. This would allow them to steal secrets and code. `github` context data can have arbitrary user input and should be treated as untrusted. Instead, use an intermediate environment variable with `env:` to store the data and use the environment variable in the `run:` script. Be sure to use double-quotes the environment variable, like this: \\\"$ENVVAR\\\".\"\n  },\n  \"properties\": {},\n  \"ruleId\": \"yaml.github-actions.security.run-shell-injection.run-shell-injection\",\n  \"id\": \"2\",\n  \"level\": \"error\"\n}","raw_issue_3":"{\n  \"fingerprints\": {\n    \"matchBasedId/v1\": \"requires login\"\n  },\n  \"locations\": [\n    {\n      \"physicalLocation\": {\n        \"artifactLocation\": {\n          \"uri\": \".github/workflows/validate-title.yml\",\n          \"uriBaseId\": \"%SRCROOT%\"\n        },\n        \"region\": {\n          \"endColumn\": 101,\n          \"endLine\": 37,\n          \"snippet\": {\n            \"text\": \"        run: ./tools/scripts/validate-conventional-style.sh \\\"${{ github.event.pull_request.title }}\\\"\"\n          },\n          \"startColumn\": 9,\n          \"startLine\": 37\n        }\n      }\n    }\n  ],\n  \"message\": {\n    \"text\": \"Using variable interpolation `${{...}}` with `github` context data in a `run:` step could allow an attacker to inject their own code into the runner. This would allow them to steal secrets and code. `github` context data can have arbitrary user input and should be treated as untrusted. Instead, use an intermediate environment variable with `env:` to store the data and use the environment variable in the `run:` script. Be sure to use double-quotes the environment variable, like this: \\\"$ENVVAR\\\".\"\n  },\n  \"properties\": {},\n  \"ruleId\": \"yaml.github-actions.security.run-shell-injection.run-shell-injection\",\n  \"id\": \"3\",\n  \"level\": \"error\"\n}",".github/workflows/validate-title.yml":"# Copyright 2022 Democratized Data Foundation\n#\n# Use of this software is governed by the Business Source License\n# included in the file licenses/BSL.txt.\n#\n# As of the Change Date specified in that file, in accordance with\n# the Business Source License, use of this software will be governed\n# by the Apache License, Version 2.0, included in the file\n# licenses/APL.txt.\n\nname: Validate Title Workflow\n\non:\n  pull_request:\n    types:\n      - edited\n      - opened\n      - reopened\n      - synchronize\n    branches:\n      - develop\n\njobs:\n  validate-title:\n    name: Validate title job\n\n    runs-on: ubuntu-latest\n\n    steps:\n      - name: Checkout code into the directory\n        uses: actions/checkout@v4\n\n      - name: Ensure the scripts are not broken\n        run: make test:scripts\n\n      - name: Run the validation script on the title\n        run: ./tools/scripts/validate-conventional-style.sh \"${{ github.event.pull_request.title }}\"\n","raw_issue_4":"{\n  \"fingerprints\": {\n    \"matchBasedId/v1\": \"requires login\"\n  },\n  \"locations\": [\n    {\n      \"physicalLocation\": {\n        \"artifactLocation\": {\n          \"uri\": \"cli/lens_set_registry.go\",\n          \"uriBaseId\": \"%SRCROOT%\"\n        },\n        \"region\": {\n          \"endColumn\": 90,\n          \"endLine\": 50,\n          \"snippet\": {\n            \"text\": \"\\t\\t\\tcollectionID, err := strconv.ParseUint(args[0], 10, 64)\\n\\t\\t\\tif err != nil {\\n\\t\\t\\t\\treturn err\\n\\t\\t\\t}\\n\\n\\t\\t\\treturn store.LensRegistry().SetMigration(cmd.Context(), uint32(collectionID), lensCfg)\"\n          },\n          \"startColumn\": 4,\n          \"startLine\": 45\n        }\n      }\n    }\n  ],\n  \"message\": {\n    \"text\": \"Downcasting or changing sign of an integer with `uint32` method\"\n  },\n  \"properties\": {},\n  \"ruleId\": \"trailofbits.go.string-to-int-signedness-cast.string-to-int-signedness-cast\",\n  \"id\": \"4\",\n  \"level\": \"warning\"\n}","cli/lens_set_registry.go":"// Copyright 2023 Democratized Data Foundation\n//\n// Use of this software is governed by the Business Source License\n// included in the file licenses/BSL.txt.\n//\n// As of the Change Date specified in that file, in accordance with\n// the Business Source License, use of this software will be governed\n// by the Apache License, Version 2.0, included in the file\n// licenses/APL.txt.\n\npackage cli\n\nimport (\n\t\"encoding/json\"\n\t\"strconv\"\n\t\"strings\"\n\n\t\"github.com/lens-vm/lens/host-go/config/model\"\n\t\"github.com/spf13/cobra\"\n)\n\nfunc MakeLensSetRegistryCommand() *cobra.Command {\n\tvar cmd = &cobra.Command{\n\t\tUse:   \"set-registry [collectionID] [cfg]\",\n\t\tShort: \"Set a schema migration within the DefraDB LensRegistry\",\n\t\tLong: `Set a migration to a collection within the LensRegistry of the local DefraDB node.\nDoes not persist the migration after restart.\n\nExample: set from an argument string:\n  defradb client lens set-registry 2 '{\"lenses\": [...'\n\nLearn more about the DefraDB GraphQL Schema Language on https://docs.source.network.`,\n\t\tArgs: cobra.ExactArgs(2),\n\t\tRunE: func(cmd *cobra.Command, args []string) error {\n\t\t\tstore := mustGetContextStore(cmd)\n\n\t\t\tdecoder := json.NewDecoder(strings.NewReader(args[1]))\n\t\t\tdecoder.DisallowUnknownFields()\n\n\t\t\tvar lensCfg model.Lens\n\t\t\tif err := decoder.Decode(&lensCfg); err != nil {\n\t\t\t\treturn NewErrInvalidLensConfig(err)\n\t\t\t}\n\n\t\t\tcollectionID, err := strconv.ParseUint(args[0], 10, 64)\n\t\t\tif err != nil {\n\t\t\t\treturn err\n\t\t\t}\n\n\t\t\treturn store.LensRegistry().SetMigration(cmd.Context(), uint32(collectionID), lensCfg)\n\t\t},\n\t}\n\treturn cmd\n}\n","raw_issue_5":"{\n  \"fingerprints\": {\n    \"matchBasedId/v1\": \"requires login\"\n  },\n  \"locations\": [\n    {\n      \"physicalLocation\": {\n        \"artifactLocation\": {\n          \"uri\": \"http/handler_collection.go\",\n          \"uriBaseId\": \"%SRCROOT%\"\n        },\n        \"region\": {\n          \"endColumn\": 49,\n          \"endLine\": 246,\n          \"snippet\": {\n            \"text\": \"\\t\\t_, err = fmt.Fprintf(rw, \\\"data: %s\\\\n\\\\n\\\", data)\"\n          },\n          \"startColumn\": 12,\n          \"startLine\": 246\n        }\n      }\n    }\n  ],\n  \"message\": {\n    \"text\": \"Detected 'Fprintf' or similar writing to 'http.ResponseWriter'. This bypasses HTML escaping that prevents cross-site scripting vulnerabilities. Instead, use the 'html/template' package to render data to users.\"\n  },\n  \"properties\": {},\n  \"ruleId\": \"go.lang.security.audit.xss.no-fprintf-to-responsewriter.no-fprintf-to-responsewriter\",\n  \"id\": \"5\",\n  \"level\": \"warning\"\n}","http/handler_collection.go":"// Copyright 2023 Democratized Data Foundation\n//\n// Use of this software is governed by the Business Source License\n// included in the file licenses/BSL.txt.\n//\n// As of the Change Date specified in that file, in accordance with\n// the Business Source License, use of this software will be governed\n// by the Apache License, Version 2.0, included in the file\n// licenses/APL.txt.\n\npackage http\n\nimport (\n\t\"encoding/json\"\n\t\"fmt\"\n\t\"io\"\n\t\"net/http\"\n\t\"strconv\"\n\t\"strings\"\n\n\t\"github.com/getkin/kin-openapi/openapi3\"\n\t\"github.com/go-chi/chi/v5\"\n\n\t\"github.com/sourcenetwork/defradb/client\"\n\t\"github.com/sourcenetwork/defradb/internal/encryption\"\n)\n\nconst docEncryptParam = \"encrypt\"\nconst docEncryptFieldsParam = \"encryptFields\"\n\ntype collectionHandler struct{}\n\ntype CollectionDeleteRequest struct {\n\tFilter any `json:\"filter\"`\n}\n\ntype CollectionUpdateRequest struct {\n\tFilter  any    `json:\"filter\"`\n\tUpdater string `json:\"updater\"`\n}\n\nfunc (s *collectionHandler) Create(rw http.ResponseWriter, req *http.Request) {\n\tcol := mustGetContextClientCollection(req)\n\n\tdata, err := io.ReadAll(req.Body)\n\tif err != nil {\n\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{err})\n\t\treturn\n\t}\n\n\tctx := req.Context()\n\tq := req.URL.Query()\n\tencConf := encryption.DocEncConfig{}\n\tif q.Get(docEncryptParam) == \"true\" {\n\t\tencConf.IsDocEncrypted = true\n\t}\n\tif q.Get(docEncryptFieldsParam) != \"\" {\n\t\tencConf.EncryptedFields = strings.Split(q.Get(docEncryptFieldsParam), \",\")\n\t}\n\tif encConf.IsDocEncrypted || len(encConf.EncryptedFields) > 0 {\n\t\tctx = encryption.SetContextConfig(ctx, encConf)\n\t}\n\n\tswitch {\n\tcase client.IsJSONArray(data):\n\t\tdocList, err := client.NewDocsFromJSON(data, col.Definition())\n\t\tif err != nil {\n\t\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{err})\n\t\t\treturn\n\t\t}\n\n\t\tif err := col.CreateMany(ctx, docList); err != nil {\n\t\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{err})\n\t\t\treturn\n\t\t}\n\t\trw.WriteHeader(http.StatusOK)\n\tdefault:\n\t\tdoc, err := client.NewDocFromJSON(data, col.Definition())\n\t\tif err != nil {\n\t\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{err})\n\t\t\treturn\n\t\t}\n\t\tif err := col.Create(ctx, doc); err != nil {\n\t\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{err})\n\t\t\treturn\n\t\t}\n\t\trw.WriteHeader(http.StatusOK)\n\t}\n}\n\nfunc (s *collectionHandler) DeleteWithFilter(rw http.ResponseWriter, req *http.Request) {\n\tcol := mustGetContextClientCollection(req)\n\n\tvar request CollectionDeleteRequest\n\tif err := requestJSON(req, &request); err != nil {\n\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{err})\n\t\treturn\n\t}\n\n\tresult, err := col.DeleteWithFilter(req.Context(), request.Filter)\n\tif err != nil {\n\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{err})\n\t\treturn\n\t}\n\tresponseJSON(rw, http.StatusOK, result)\n}\n\nfunc (s *collectionHandler) UpdateWithFilter(rw http.ResponseWriter, req *http.Request) {\n\tcol := mustGetContextClientCollection(req)\n\n\tvar request CollectionUpdateRequest\n\tif err := requestJSON(req, &request); err != nil {\n\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{err})\n\t\treturn\n\t}\n\n\tresult, err := col.UpdateWithFilter(req.Context(), request.Filter, request.Updater)\n\tif err != nil {\n\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{err})\n\t\treturn\n\t}\n\tresponseJSON(rw, http.StatusOK, result)\n}\n\nfunc (s *collectionHandler) Update(rw http.ResponseWriter, req *http.Request) {\n\tcol := mustGetContextClientCollection(req)\n\n\tdocID, err := client.NewDocIDFromString(chi.URLParam(req, \"docID\"))\n\tif err != nil {\n\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{err})\n\t\treturn\n\t}\n\n\tdoc, err := col.Get(req.Context(), docID, true)\n\tif err != nil {\n\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{err})\n\t\treturn\n\t}\n\n\tif doc == nil {\n\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{client.ErrDocumentNotFoundOrNotAuthorized})\n\t\treturn\n\t}\n\n\tpatch, err := io.ReadAll(req.Body)\n\tif err != nil {\n\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{err})\n\t\treturn\n\t}\n\tif err := doc.SetWithJSON(patch); err != nil {\n\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{err})\n\t\treturn\n\t}\n\terr = col.Update(req.Context(), doc)\n\tif err != nil {\n\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{err})\n\t\treturn\n\t}\n\trw.WriteHeader(http.StatusOK)\n}\n\nfunc (s *collectionHandler) Delete(rw http.ResponseWriter, req *http.Request) {\n\tcol := mustGetContextClientCollection(req)\n\n\tdocID, err := client.NewDocIDFromString(chi.URLParam(req, \"docID\"))\n\tif err != nil {\n\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{err})\n\t\treturn\n\t}\n\n\t_, err = col.Delete(req.Context(), docID)\n\tif err != nil {\n\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{err})\n\t\treturn\n\t}\n\trw.WriteHeader(http.StatusOK)\n}\n\nfunc (s *collectionHandler) Get(rw http.ResponseWriter, req *http.Request) {\n\tcol := mustGetContextClientCollection(req)\n\tshowDeleted, _ := strconv.ParseBool(req.URL.Query().Get(\"show_deleted\"))\n\n\tdocID, err := client.NewDocIDFromString(chi.URLParam(req, \"docID\"))\n\tif err != nil {\n\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{err})\n\t\treturn\n\t}\n\n\tdoc, err := col.Get(req.Context(), docID, showDeleted)\n\tif err != nil {\n\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{err})\n\t\treturn\n\t}\n\n\tif doc == nil {\n\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{client.ErrDocumentNotFoundOrNotAuthorized})\n\t\treturn\n\t}\n\n\tdocMap, err := doc.ToMap()\n\tif err != nil {\n\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{err})\n\t\treturn\n\t}\n\tresponseJSON(rw, http.StatusOK, docMap)\n}\n\ntype DocIDResult struct {\n\tDocID string `json:\"docID\"`\n\tError string `json:\"error\"`\n}\n\nfunc (s *collectionHandler) GetAllDocIDs(rw http.ResponseWriter, req *http.Request) {\n\tcol := mustGetContextClientCollection(req)\n\n\tflusher, ok := rw.(http.Flusher)\n\tif !ok {\n\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{ErrStreamingNotSupported})\n\t\treturn\n\t}\n\n\tdocIDsResult, err := col.GetAllDocIDs(req.Context())\n\tif err != nil {\n\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{err})\n\t\treturn\n\t}\n\n\trw.Header().Set(\"Content-Type\", \"text/event-stream\")\n\trw.Header().Set(\"Cache-Control\", \"no-cache\")\n\trw.Header().Set(\"Connection\", \"keep-alive\")\n\n\trw.WriteHeader(http.StatusOK)\n\tflusher.Flush()\n\n\tfor docID := range docIDsResult {\n\t\tresults := &DocIDResult{\n\t\t\tDocID: docID.ID.String(),\n\t\t}\n\t\tif docID.Err != nil {\n\t\t\tresults.Error = docID.Err.Error()\n\t\t}\n\t\tdata, err := json.Marshal(results)\n\t\tif err != nil {\n\t\t\treturn\n\t\t}\n\t\t_, err = fmt.Fprintf(rw, \"data: %s\\n\\n\", data)\n\t\tif err != nil {\n\t\t\treturn\n\t\t}\n\t\tflusher.Flush()\n\t}\n}\n\nfunc (s *collectionHandler) CreateIndex(rw http.ResponseWriter, req *http.Request) {\n\tcol := mustGetContextClientCollection(req)\n\n\tvar indexDesc client.IndexDescription\n\tif err := requestJSON(req, &indexDesc); err != nil {\n\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{err})\n\t\treturn\n\t}\n\tdescWithoutID := client.IndexDescriptionCreateRequest{\n\t\tName:   indexDesc.Name,\n\t\tFields: indexDesc.Fields,\n\t\tUnique: indexDesc.Unique,\n\t}\n\tindex, err := col.CreateIndex(req.Context(), descWithoutID)\n\tif err != nil {\n\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{err})\n\t\treturn\n\t}\n\tresponseJSON(rw, http.StatusOK, index)\n}\n\nfunc (s *collectionHandler) GetIndexes(rw http.ResponseWriter, req *http.Request) {\n\tstore := mustGetContextClientStore(req)\n\tindexesMap, err := store.GetAllIndexes(req.Context())\n\n\tif err != nil {\n\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{err})\n\t\treturn\n\t}\n\tindexes := make([]client.IndexDescription, 0, len(indexesMap))\n\tfor _, index := range indexesMap {\n\t\tindexes = append(indexes, index...)\n\t}\n\tresponseJSON(rw, http.StatusOK, indexes)\n}\n\nfunc (s *collectionHandler) DropIndex(rw http.ResponseWriter, req *http.Request) {\n\tcol := mustGetContextClientCollection(req)\n\n\terr := col.DropIndex(req.Context(), chi.URLParam(req, \"index\"))\n\tif err != nil {\n\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{err})\n\t\treturn\n\t}\n\trw.WriteHeader(http.StatusOK)\n}\n\nfunc (h *collectionHandler) bindRoutes(router *Router) {\n\terrorResponse := &openapi3.ResponseRef{\n\t\tRef: \"#/components/responses/error\",\n\t}\n\tsuccessResponse := &openapi3.ResponseRef{\n\t\tRef: \"#/components/responses/success\",\n\t}\n\tcollectionUpdateSchema := &openapi3.SchemaRef{\n\t\tRef: \"#/components/schemas/collection_update\",\n\t}\n\tupdateResultSchema := &openapi3.SchemaRef{\n\t\tRef: \"#/components/schemas/update_result\",\n\t}\n\tcollectionDeleteSchema := &openapi3.SchemaRef{\n\t\tRef: \"#/components/schemas/collection_delete\",\n\t}\n\tdeleteResultSchema := &openapi3.SchemaRef{\n\t\tRef: \"#/components/schemas/delete_result\",\n\t}\n\tdocumentSchema := &openapi3.SchemaRef{\n\t\tRef: \"#/components/schemas/document\",\n\t}\n\tindexSchema := &openapi3.SchemaRef{\n\t\tRef: \"#/components/schemas/index\",\n\t}\n\tindexCreateRequestSchema := &openapi3.SchemaRef{\n\t\tRef: \"#/components/schemas/index_create_request\",\n\t}\n\n\tcollectionNamePathParam := openapi3.NewPathParameter(\"name\").\n\t\tWithDescription(\"Collection name\").\n\t\tWithRequired(true).\n\t\tWithSchema(openapi3.NewStringSchema())\n\n\tdocumentArraySchema := openapi3.NewArraySchema()\n\tdocumentArraySchema.Items = documentSchema\n\n\tcollectionCreateSchema := openapi3.NewOneOfSchema()\n\tcollectionCreateSchema.OneOf = openapi3.SchemaRefs{\n\t\tdocumentSchema,\n\t\topenapi3.NewSchemaRef(\"\", documentArraySchema),\n\t}\n\n\tcollectionCreateRequest := openapi3.NewRequestBody().\n\t\tWithRequired(true).\n\t\tWithContent(openapi3.NewContentWithJSONSchema(collectionCreateSchema))\n\n\tcollectionCreate := openapi3.NewOperation()\n\tcollectionCreate.OperationID = \"collection_create\"\n\tcollectionCreate.Description = \"Create document(s) in a collection\"\n\tcollectionCreate.Tags = []string{\"collection\"}\n\tcollectionCreate.AddParameter(collectionNamePathParam)\n\tcollectionCreate.RequestBody = &openapi3.RequestBodyRef{\n\t\tValue: collectionCreateRequest,\n\t}\n\tcollectionCreate.Responses = openapi3.NewResponses()\n\tcollectionCreate.Responses.Set(\"200\", successResponse)\n\tcollectionCreate.Responses.Set(\"400\", errorResponse)\n\n\tcollectionUpdateWithRequest := openapi3.NewRequestBody().\n\t\tWithRequired(true).\n\t\tWithContent(openapi3.NewContentWithJSONSchemaRef(collectionUpdateSchema))\n\n\tcollectionUpdateWithResponse := openapi3.NewResponse().\n\t\tWithDescription(\"Update results\").\n\t\tWithJSONSchemaRef(updateResultSchema)\n\n\tcollectionUpdateWith := openapi3.NewOperation()\n\tcollectionUpdateWith.OperationID = \"collection_update_with_filter\"\n\tcollectionUpdateWith.Description = \"Update document(s) in a collection\"\n\tcollectionUpdateWith.Tags = []string{\"collection\"}\n\tcollectionUpdateWith.AddParameter(collectionNamePathParam)\n\tcollectionUpdateWith.RequestBody = &openapi3.RequestBodyRef{\n\t\tValue: collectionUpdateWithRequest,\n\t}\n\tcollectionUpdateWith.AddResponse(200, collectionUpdateWithResponse)\n\tcollectionUpdateWith.Responses.Set(\"400\", errorResponse)\n\n\tcollectionDeleteWithRequest := openapi3.NewRequestBody().\n\t\tWithRequired(true).\n\t\tWithContent(openapi3.NewContentWithJSONSchemaRef(collectionDeleteSchema))\n\n\tcollectionDeleteWithResponse := openapi3.NewResponse().\n\t\tWithDescription(\"Delete results\").\n\t\tWithJSONSchemaRef(deleteResultSchema)\n\n\tcollectionDeleteWith := openapi3.NewOperation()\n\tcollectionDeleteWith.OperationID = \"collection_delete_with_filter\"\n\tcollectionDeleteWith.Description = \"Delete document(s) from a collection\"\n\tcollectionDeleteWith.Tags = []string{\"collection\"}\n\tcollectionDeleteWith.AddParameter(collectionNamePathParam)\n\tcollectionDeleteWith.RequestBody = &openapi3.RequestBodyRef{\n\t\tValue: collectionDeleteWithRequest,\n\t}\n\tcollectionDeleteWith.AddResponse(200, collectionDeleteWithResponse)\n\tcollectionDeleteWith.Responses.Set(\"400\", errorResponse)\n\n\tcreateIndexRequest := openapi3.NewRequestBody().\n\t\tWithRequired(true).\n\t\tWithContent(openapi3.NewContentWithJSONSchemaRef(indexCreateRequestSchema))\n\tcreateIndexResponse := openapi3.NewResponse().\n\t\tWithDescription(\"Index description\").\n\t\tWithJSONSchemaRef(indexSchema)\n\n\tcreateIndex := openapi3.NewOperation()\n\tcreateIndex.OperationID = \"index_create\"\n\tcreateIndex.Description = \"Create a secondary index\"\n\tcreateIndex.Tags = []string{\"index\"}\n\tcreateIndex.AddParameter(collectionNamePathParam)\n\tcreateIndex.RequestBody = &openapi3.RequestBodyRef{\n\t\tValue: createIndexRequest,\n\t}\n\tcreateIndex.AddResponse(200, createIndexResponse)\n\tcreateIndex.Responses.Set(\"400\", errorResponse)\n\n\tindexArraySchema := openapi3.NewArraySchema()\n\tindexArraySchema.Items = indexSchema\n\n\tgetIndexesResponse := openapi3.NewResponse().\n\t\tWithDescription(\"List of indexes\").\n\t\tWithJSONSchema(indexArraySchema)\n\n\tgetIndexes := openapi3.NewOperation()\n\tgetIndexes.OperationID = \"index_list\"\n\tgetIndexes.Description = \"List secondary indexes\"\n\tgetIndexes.Tags = []string{\"index\"}\n\tgetIndexes.AddParameter(collectionNamePathParam)\n\tgetIndexes.AddResponse(200, getIndexesResponse)\n\tgetIndexes.Responses.Set(\"400\", errorResponse)\n\n\tindexPathParam := openapi3.NewPathParameter(\"index\").\n\t\tWithRequired(true).\n\t\tWithSchema(openapi3.NewStringSchema())\n\n\tdropIndex := openapi3.NewOperation()\n\tdropIndex.OperationID = \"index_drop\"\n\tdropIndex.Description = \"Delete a secondary index\"\n\tdropIndex.Tags = []string{\"index\"}\n\tdropIndex.AddParameter(collectionNamePathParam)\n\tdropIndex.AddParameter(indexPathParam)\n\tdropIndex.Responses = openapi3.NewResponses()\n\tdropIndex.Responses.Set(\"200\", successResponse)\n\tdropIndex.Responses.Set(\"400\", errorResponse)\n\n\tdocumentIDPathParam := openapi3.NewPathParameter(\"docID\").\n\t\tWithRequired(true).\n\t\tWithSchema(openapi3.NewStringSchema())\n\n\tcollectionGetResponse := openapi3.NewResponse().\n\t\tWithDescription(\"Document value\").\n\t\tWithJSONSchemaRef(documentSchema)\n\n\tcollectionGet := openapi3.NewOperation()\n\tcollectionGet.Description = \"Get a document by docID\"\n\tcollectionGet.OperationID = \"collection_get\"\n\tcollectionGet.Tags = []string{\"collection\"}\n\tcollectionGet.AddParameter(collectionNamePathParam)\n\tcollectionGet.AddParameter(documentIDPathParam)\n\tcollectionGet.AddResponse(200, collectionGetResponse)\n\tcollectionGet.Responses.Set(\"400\", errorResponse)\n\n\tcollectionUpdate := openapi3.NewOperation()\n\tcollectionUpdate.Description = \"Update a document by docID\"\n\tcollectionUpdate.OperationID = \"collection_update\"\n\tcollectionUpdate.Tags = []string{\"collection\"}\n\tcollectionUpdate.AddParameter(collectionNamePathParam)\n\tcollectionUpdate.AddParameter(documentIDPathParam)\n\tcollectionUpdate.Responses = openapi3.NewResponses()\n\tcollectionUpdate.Responses.Set(\"200\", successResponse)\n\tcollectionUpdate.Responses.Set(\"400\", errorResponse)\n\n\tcollectionDelete := openapi3.NewOperation()\n\tcollectionDelete.Description = \"Delete a document by docID\"\n\tcollectionDelete.OperationID = \"collection_delete\"\n\tcollectionDelete.Tags = []string{\"collection\"}\n\tcollectionDelete.AddParameter(collectionNamePathParam)\n\tcollectionDelete.AddParameter(documentIDPathParam)\n\tcollectionDelete.Responses = openapi3.NewResponses()\n\tcollectionDelete.Responses.Set(\"200\", successResponse)\n\tcollectionDelete.Responses.Set(\"400\", errorResponse)\n\n\tcollectionKeys := openapi3.NewOperation()\n\tcollectionKeys.AddParameter(collectionNamePathParam)\n\tcollectionKeys.Description = \"Get all document IDs\"\n\tcollectionKeys.OperationID = \"collection_keys\"\n\tcollectionKeys.Tags = []string{\"collection\"}\n\tcollectionKeys.Responses = openapi3.NewResponses()\n\tcollectionKeys.Responses.Set(\"200\", successResponse)\n\tcollectionKeys.Responses.Set(\"400\", errorResponse)\n\n\trouter.AddRoute(\"/collections/{name}\", http.MethodGet, collectionKeys, h.GetAllDocIDs)\n\trouter.AddRoute(\"/collections/{name}\", http.MethodPost, collectionCreate, h.Create)\n\trouter.AddRoute(\"/collections/{name}\", http.MethodPatch, collectionUpdateWith, h.UpdateWithFilter)\n\trouter.AddRoute(\"/collections/{name}\", http.MethodDelete, collectionDeleteWith, h.DeleteWithFilter)\n\trouter.AddRoute(\"/collections/{name}/indexes\", http.MethodPost, createIndex, h.CreateIndex)\n\trouter.AddRoute(\"/collections/{name}/indexes\", http.MethodGet, getIndexes, h.GetIndexes)\n\trouter.AddRoute(\"/collections/{name}/indexes/{index}\", http.MethodDelete, dropIndex, h.DropIndex)\n\trouter.AddRoute(\"/collections/{name}/{docID}\", http.MethodGet, collectionGet, h.Get)\n\trouter.AddRoute(\"/collections/{name}/{docID}\", http.MethodPatch, collectionUpdate, h.Update)\n\trouter.AddRoute(\"/collections/{name}/{docID}\", http.MethodDelete, collectionDelete, h.Delete)\n}\n","raw_issue_6":"{\n  \"fingerprints\": {\n    \"matchBasedId/v1\": \"requires login\"\n  },\n  \"locations\": [\n    {\n      \"physicalLocation\": {\n        \"artifactLocation\": {\n          \"uri\": \"http/handler_store.go\",\n          \"uriBaseId\": \"%SRCROOT%\"\n        },\n        \"region\": {\n          \"endColumn\": 50,\n          \"endLine\": 349,\n          \"snippet\": {\n            \"text\": \"\\t\\t\\t_, err = fmt.Fprintf(rw, \\\"data: %s\\\\n\\\\n\\\", data)\"\n          },\n          \"startColumn\": 13,\n          \"startLine\": 349\n        }\n      }\n    }\n  ],\n  \"message\": {\n    \"text\": \"Detected 'Fprintf' or similar writing to 'http.ResponseWriter'. This bypasses HTML escaping that prevents cross-site scripting vulnerabilities. Instead, use the 'html/template' package to render data to users.\"\n  },\n  \"properties\": {},\n  \"ruleId\": \"go.lang.security.audit.xss.no-fprintf-to-responsewriter.no-fprintf-to-responsewriter\",\n  \"id\": \"6\",\n  \"level\": \"warning\"\n}","http/handler_store.go":"// Copyright 2023 Democratized Data Foundation\n//\n// Use of this software is governed by the Business Source License\n// included in the file licenses/BSL.txt.\n//\n// As of the Change Date specified in that file, in accordance with\n// the Business Source License, use of this software will be governed\n// by the Apache License, Version 2.0, included in the file\n// licenses/APL.txt.\n\npackage http\n\nimport (\n\t\"encoding/json\"\n\t\"fmt\"\n\t\"io\"\n\t\"net/http\"\n\t\"strconv\"\n\n\t\"github.com/getkin/kin-openapi/openapi3\"\n\t\"github.com/sourcenetwork/immutable\"\n\n\t\"github.com/sourcenetwork/defradb/client\"\n)\n\ntype storeHandler struct{}\n\nfunc (s *storeHandler) BasicImport(rw http.ResponseWriter, req *http.Request) {\n\tstore := mustGetContextClientStore(req)\n\n\tvar config client.BackupConfig\n\tif err := requestJSON(req, &config); err != nil {\n\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{err})\n\t\treturn\n\t}\n\terr := store.BasicImport(req.Context(), config.Filepath)\n\tif err != nil {\n\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{err})\n\t\treturn\n\t}\n\trw.WriteHeader(http.StatusOK)\n}\n\nfunc (s *storeHandler) BasicExport(rw http.ResponseWriter, req *http.Request) {\n\tstore := mustGetContextClientStore(req)\n\n\tvar config client.BackupConfig\n\tif err := requestJSON(req, &config); err != nil {\n\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{err})\n\t\treturn\n\t}\n\terr := store.BasicExport(req.Context(), &config)\n\tif err != nil {\n\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{err})\n\t\treturn\n\t}\n\trw.WriteHeader(http.StatusOK)\n}\n\nfunc (s *storeHandler) AddSchema(rw http.ResponseWriter, req *http.Request) {\n\tstore := mustGetContextClientStore(req)\n\n\tschema, err := io.ReadAll(req.Body)\n\tif err != nil {\n\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{err})\n\t\treturn\n\t}\n\tcols, err := store.AddSchema(req.Context(), string(schema))\n\tif err != nil {\n\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{err})\n\t\treturn\n\t}\n\tresponseJSON(rw, http.StatusOK, cols)\n}\n\nfunc (s *storeHandler) PatchSchema(rw http.ResponseWriter, req *http.Request) {\n\tstore := mustGetContextClientStore(req)\n\n\tvar message patchSchemaRequest\n\terr := requestJSON(req, &message)\n\tif err != nil {\n\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{err})\n\t\treturn\n\t}\n\n\terr = store.PatchSchema(req.Context(), message.Patch, message.Migration, message.SetAsDefaultVersion)\n\tif err != nil {\n\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{err})\n\t\treturn\n\t}\n\trw.WriteHeader(http.StatusOK)\n}\n\nfunc (s *storeHandler) PatchCollection(rw http.ResponseWriter, req *http.Request) {\n\tstore := mustGetContextClientStore(req)\n\n\tvar patch string\n\terr := requestJSON(req, &patch)\n\tif err != nil {\n\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{err})\n\t\treturn\n\t}\n\n\terr = store.PatchCollection(req.Context(), patch)\n\tif err != nil {\n\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{err})\n\t\treturn\n\t}\n\trw.WriteHeader(http.StatusOK)\n}\n\nfunc (s *storeHandler) SetActiveSchemaVersion(rw http.ResponseWriter, req *http.Request) {\n\tstore := mustGetContextClientStore(req)\n\n\tschemaVersionID, err := io.ReadAll(req.Body)\n\tif err != nil {\n\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{err})\n\t\treturn\n\t}\n\terr = store.SetActiveSchemaVersion(req.Context(), string(schemaVersionID))\n\tif err != nil {\n\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{err})\n\t\treturn\n\t}\n\trw.WriteHeader(http.StatusOK)\n}\n\nfunc (s *storeHandler) AddView(rw http.ResponseWriter, req *http.Request) {\n\tstore := mustGetContextClientStore(req)\n\n\tvar message addViewRequest\n\terr := requestJSON(req, &message)\n\tif err != nil {\n\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{err})\n\t\treturn\n\t}\n\n\tdefs, err := store.AddView(req.Context(), message.Query, message.SDL, message.Transform)\n\tif err != nil {\n\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{err})\n\t\treturn\n\t}\n\n\tresponseJSON(rw, http.StatusOK, defs)\n}\n\nfunc (s *storeHandler) SetMigration(rw http.ResponseWriter, req *http.Request) {\n\tstore := mustGetContextClientStore(req)\n\n\tvar cfg client.LensConfig\n\tif err := requestJSON(req, &cfg); err != nil {\n\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{err})\n\t\treturn\n\t}\n\n\terr := store.SetMigration(req.Context(), cfg)\n\tif err != nil {\n\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{err})\n\t\treturn\n\t}\n\trw.WriteHeader(http.StatusOK)\n}\n\nfunc (s *storeHandler) GetCollection(rw http.ResponseWriter, req *http.Request) {\n\tstore := mustGetContextClientStore(req)\n\n\toptions := client.CollectionFetchOptions{}\n\tif req.URL.Query().Has(\"name\") {\n\t\toptions.Name = immutable.Some(req.URL.Query().Get(\"name\"))\n\t}\n\tif req.URL.Query().Has(\"version_id\") {\n\t\toptions.SchemaVersionID = immutable.Some(req.URL.Query().Get(\"version_id\"))\n\t}\n\tif req.URL.Query().Has(\"schema_root\") {\n\t\toptions.SchemaRoot = immutable.Some(req.URL.Query().Get(\"schema_root\"))\n\t}\n\tif req.URL.Query().Has(\"get_inactive\") {\n\t\tgetInactiveStr := req.URL.Query().Get(\"get_inactive\")\n\t\tvar err error\n\t\tgetInactive, err := strconv.ParseBool(getInactiveStr)\n\t\tif err != nil {\n\t\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{err})\n\t\t\treturn\n\t\t}\n\t\toptions.IncludeInactive = immutable.Some(getInactive)\n\t}\n\n\tcols, err := store.GetCollections(req.Context(), options)\n\tif err != nil {\n\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{err})\n\t\treturn\n\t}\n\tcolDesc := make([]client.CollectionDefinition, len(cols))\n\tfor i, col := range cols {\n\t\tcolDesc[i] = col.Definition()\n\t}\n\tresponseJSON(rw, http.StatusOK, colDesc)\n}\n\nfunc (s *storeHandler) GetSchema(rw http.ResponseWriter, req *http.Request) {\n\tstore := mustGetContextClientStore(req)\n\n\toptions := client.SchemaFetchOptions{}\n\tif req.URL.Query().Has(\"version_id\") {\n\t\toptions.ID = immutable.Some(req.URL.Query().Get(\"version_id\"))\n\t}\n\tif req.URL.Query().Has(\"root\") {\n\t\toptions.Root = immutable.Some(req.URL.Query().Get(\"root\"))\n\t}\n\tif req.URL.Query().Has(\"name\") {\n\t\toptions.Name = immutable.Some(req.URL.Query().Get(\"name\"))\n\t}\n\n\tschema, err := store.GetSchemas(req.Context(), options)\n\tif err != nil {\n\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{err})\n\t\treturn\n\t}\n\tresponseJSON(rw, http.StatusOK, schema)\n}\n\nfunc (s *storeHandler) RefreshViews(rw http.ResponseWriter, req *http.Request) {\n\tstore := mustGetContextClientStore(req)\n\n\toptions := client.CollectionFetchOptions{}\n\tif req.URL.Query().Has(\"name\") {\n\t\toptions.Name = immutable.Some(req.URL.Query().Get(\"name\"))\n\t}\n\tif req.URL.Query().Has(\"version_id\") {\n\t\toptions.SchemaVersionID = immutable.Some(req.URL.Query().Get(\"version_id\"))\n\t}\n\tif req.URL.Query().Has(\"schema_root\") {\n\t\toptions.SchemaRoot = immutable.Some(req.URL.Query().Get(\"schema_root\"))\n\t}\n\tif req.URL.Query().Has(\"get_inactive\") {\n\t\tgetInactiveStr := req.URL.Query().Get(\"get_inactive\")\n\t\tvar err error\n\t\tgetInactive, err := strconv.ParseBool(getInactiveStr)\n\t\tif err != nil {\n\t\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{err})\n\t\t\treturn\n\t\t}\n\t\toptions.IncludeInactive = immutable.Some(getInactive)\n\t}\n\n\terr := store.RefreshViews(req.Context(), options)\n\tif err != nil {\n\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{err})\n\t\treturn\n\t}\n\trw.WriteHeader(http.StatusOK)\n}\n\nfunc (s *storeHandler) GetAllIndexes(rw http.ResponseWriter, req *http.Request) {\n\tstore := mustGetContextClientStore(req)\n\n\tindexes, err := store.GetAllIndexes(req.Context())\n\tif err != nil {\n\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{err})\n\t\treturn\n\t}\n\tresponseJSON(rw, http.StatusOK, indexes)\n}\n\nfunc (s *storeHandler) PrintDump(rw http.ResponseWriter, req *http.Request) {\n\tdb := mustGetContextClientDB(req)\n\n\tif err := db.PrintDump(req.Context()); err != nil {\n\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{err})\n\t\treturn\n\t}\n\trw.WriteHeader(http.StatusOK)\n}\n\ntype GraphQLRequest struct {\n\tQuery         string         `json:\"query\"`\n\tOperationName string         `json:\"operationName\"`\n\tVariables     map[string]any `json:\"variables\"`\n}\n\nfunc (s *storeHandler) ExecRequest(rw http.ResponseWriter, req *http.Request) {\n\tstore := mustGetContextClientStore(req)\n\n\tvar request GraphQLRequest\n\tswitch {\n\tcase req.URL.Query().Get(\"query\") != \"\":\n\n\t\trequest.Query = req.URL.Query().Get(\"query\")\n\n\t\trequest.OperationName = req.URL.Query().Get(\"operationName\")\n\n\t\tvariablesFromQuery := req.URL.Query().Get(\"variables\")\n\t\tif variablesFromQuery != \"\" {\n\t\t\tvar variables map[string]any\n\t\t\tif err := json.Unmarshal([]byte(variablesFromQuery), &variables); err != nil {\n\t\t\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{err})\n\t\t\t\treturn\n\t\t\t}\n\t\t\trequest.Variables = variables\n\t\t}\n\n\tcase req.Body != nil:\n\t\tif err := requestJSON(req, &request); err != nil {\n\t\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{err})\n\t\t\treturn\n\t\t}\n\tdefault:\n\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{ErrMissingRequest})\n\t\treturn\n\t}\n\tvar options []client.RequestOption\n\tif request.OperationName != \"\" {\n\t\toptions = append(options, client.WithOperationName(request.OperationName))\n\t}\n\tif len(request.Variables) > 0 {\n\t\toptions = append(options, client.WithVariables(request.Variables))\n\t}\n\tresult := store.ExecRequest(req.Context(), request.Query, options...)\n\n\tif result.Subscription == nil {\n\t\tresponseJSON(rw, http.StatusOK, result.GQL)\n\t\treturn\n\t}\n\tflusher, ok := rw.(http.Flusher)\n\tif !ok {\n\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{ErrStreamingNotSupported})\n\t\treturn\n\t}\n\n\trw.Header().Add(\"Content-Type\", \"text/event-stream\")\n\trw.Header().Add(\"Cache-Control\", \"no-cache\")\n\trw.Header().Add(\"Connection\", \"keep-alive\")\n\n\trw.WriteHeader(http.StatusOK)\n\tflusher.Flush()\n\n\tfor {\n\t\tselect {\n\t\tcase \u003c-req.Context().Done():\n\t\t\treturn\n\t\tcase item, open := \u003c-result.Subscription:\n\t\t\tif !open {\n\t\t\t\treturn\n\t\t\t}\n\t\t\tdata, err := json.Marshal(item)\n\t\t\tif err != nil {\n\t\t\t\treturn\n\t\t\t}\n\t\t\t_, err = fmt.Fprintf(rw, \"data: %s\\n\\n\", data)\n\t\t\tif err != nil {\n\t\t\t\treturn\n\t\t\t}\n\t\t\tflusher.Flush()\n\t\t}\n\t}\n}\n\nfunc (s *storeHandler) GetNodeIdentity(rw http.ResponseWriter, req *http.Request) {\n\tdb := mustGetContextClientDB(req)\n\n\tidentity, err := db.GetNodeIdentity(req.Context())\n\tif err != nil {\n\t\tresponseJSON(rw, http.StatusBadRequest, errorResponse{err})\n\t\treturn\n\t}\n\tresponseJSON(rw, http.StatusOK, identity)\n}\n\nfunc (h *storeHandler) bindRoutes(router *Router) {\n\tsuccessResponse := &openapi3.ResponseRef{\n\t\tRef: \"#/components/responses/success\",\n\t}\n\terrorResponse := &openapi3.ResponseRef{\n\t\tRef: \"#/components/responses/error\",\n\t}\n\tcollectionSchema := &openapi3.SchemaRef{\n\t\tRef: \"#/components/schemas/collection\",\n\t}\n\tcollectionDefinitionSchema := &openapi3.SchemaRef{\n\t\tRef: \"#/components/schemas/collection_definition\",\n\t}\n\tschemaSchema := &openapi3.SchemaRef{\n\t\tRef: \"#/components/schemas/schema\",\n\t}\n\tgraphQLRequestSchema := &openapi3.SchemaRef{\n\t\tRef: \"#/components/schemas/graphql_request\",\n\t}\n\tbackupConfigSchema := &openapi3.SchemaRef{\n\t\tRef: \"#/components/schemas/backup_config\",\n\t}\n\taddViewSchema := &openapi3.SchemaRef{\n\t\tRef: \"#/components/schemas/add_view_request\",\n\t}\n\tlensConfigSchema := &openapi3.SchemaRef{\n\t\tRef: \"#/components/schemas/lens_config\",\n\t}\n\tpatchSchemaRequestSchema := &openapi3.SchemaRef{\n\t\tRef: \"#/components/schemas/patch_schema_request\",\n\t}\n\tidentitySchema := &openapi3.SchemaRef{\n\t\tRef: \"#/components/schemas/identity\",\n\t}\n\n\tgraphQLResponseSchema := openapi3.NewObjectSchema().\n\t\tWithProperties(map[string]*openapi3.Schema{\n\t\t\t\"errors\": openapi3.NewArraySchema().WithItems(\n\t\t\t\topenapi3.NewObjectSchema().WithProperties(map[string]*openapi3.Schema{\n\t\t\t\t\t\"message\": openapi3.NewStringSchema(),\n\t\t\t\t}),\n\t\t\t),\n\t\t\t\"data\": openapi3.NewObjectSchema().WithAnyAdditionalProperties(),\n\t\t})\n\n\tcollectionArraySchema := openapi3.NewArraySchema()\n\tcollectionArraySchema.Items = collectionSchema\n\n\taddSchemaResponse := openapi3.NewResponse().\n\t\tWithDescription(\"Collection(s)\").\n\t\tWithJSONSchema(collectionArraySchema)\n\n\taddSchemaRequest := openapi3.NewRequestBody().\n\t\tWithContent(openapi3.NewContentWithSchema(openapi3.NewStringSchema(), []string{\"text/plain\"}))\n\n\taddSchema := openapi3.NewOperation()\n\taddSchema.OperationID = \"add_schema\"\n\taddSchema.Description = \"Add a new schema definition\"\n\taddSchema.Tags = []string{\"schema\"}\n\taddSchema.RequestBody = &openapi3.RequestBodyRef{\n\t\tValue: addSchemaRequest,\n\t}\n\taddSchema.AddResponse(200, addSchemaResponse)\n\taddSchema.Responses.Set(\"400\", errorResponse)\n\n\tpatchSchemaRequest := openapi3.NewRequestBody().\n\t\tWithJSONSchemaRef(patchSchemaRequestSchema)\n\n\tpatchSchema := openapi3.NewOperation()\n\tpatchSchema.OperationID = \"patch_schema\"\n\tpatchSchema.Description = \"Update a schema definition\"\n\tpatchSchema.Tags = []string{\"schema\"}\n\tpatchSchema.RequestBody = &openapi3.RequestBodyRef{\n\t\tValue: patchSchemaRequest,\n\t}\n\tpatchSchema.Responses = openapi3.NewResponses()\n\tpatchSchema.Responses.Set(\"200\", successResponse)\n\tpatchSchema.Responses.Set(\"400\", errorResponse)\n\n\tsetActiveSchemaVersionRequest := openapi3.NewRequestBody().\n\t\tWithContent(openapi3.NewContentWithSchema(openapi3.NewStringSchema(), []string{\"text/plain\"}))\n\n\tsetActiveSchemaVersion := openapi3.NewOperation()\n\tsetActiveSchemaVersion.OperationID = \"set_default_schema_version\"\n\tsetActiveSchemaVersion.Description = \"Set the default schema version for a collection\"\n\tsetActiveSchemaVersion.Tags = []string{\"schema\"}\n\tsetActiveSchemaVersion.RequestBody = &openapi3.RequestBodyRef{\n\t\tValue: setActiveSchemaVersionRequest,\n\t}\n\tsetActiveSchemaVersion.Responses = openapi3.NewResponses()\n\tsetActiveSchemaVersion.Responses.Set(\"200\", successResponse)\n\tsetActiveSchemaVersion.Responses.Set(\"400\", errorResponse)\n\n\tbackupRequest := openapi3.NewRequestBody().\n\t\tWithRequired(true).\n\t\tWithJSONSchemaRef(backupConfigSchema)\n\n\tbackupExport := openapi3.NewOperation()\n\tbackupExport.OperationID = \"backup_export\"\n\tbackupExport.Description = \"Export a database backup to file\"\n\tbackupExport.Tags = []string{\"backup\"}\n\tbackupExport.Responses = openapi3.NewResponses()\n\tbackupExport.Responses.Set(\"200\", successResponse)\n\tbackupExport.Responses.Set(\"400\", errorResponse)\n\tbackupExport.RequestBody = &openapi3.RequestBodyRef{\n\t\tValue: backupRequest,\n\t}\n\n\tbackupImport := openapi3.NewOperation()\n\tbackupImport.OperationID = \"backup_import\"\n\tbackupImport.Description = \"Import a database backup from file\"\n\tbackupImport.Tags = []string{\"backup\"}\n\tbackupImport.Responses = openapi3.NewResponses()\n\tbackupImport.Responses.Set(\"200\", successResponse)\n\tbackupImport.Responses.Set(\"400\", errorResponse)\n\tbackupImport.RequestBody = &openapi3.RequestBodyRef{\n\t\tValue: backupRequest,\n\t}\n\n\tcollectionNameQueryParam := openapi3.NewQueryParameter(\"name\").\n\t\tWithDescription(\"Collection name\").\n\t\tWithSchema(openapi3.NewStringSchema())\n\tcollectionSchemaRootQueryParam := openapi3.NewQueryParameter(\"schema_root\").\n\t\tWithDescription(\"Collection schema root\").\n\t\tWithSchema(openapi3.NewStringSchema())\n\tcollectionVersionIdQueryParam := openapi3.NewQueryParameter(\"version_id\").\n\t\tWithDescription(\"Collection schema version id\").\n\t\tWithSchema(openapi3.NewStringSchema())\n\tcollectionGetInactiveQueryParam := openapi3.NewQueryParameter(\"get_inactive\").\n\t\tWithDescription(\"If true, inactive collections will be returned in addition to active ones\").\n\t\tWithSchema(openapi3.NewStringSchema())\n\n\tcollectionsSchema := openapi3.NewArraySchema()\n\tcollectionsSchema.Items = collectionSchema\n\n\tcollectionResponseSchema := openapi3.NewOneOfSchema()\n\tcollectionResponseSchema.OneOf = openapi3.SchemaRefs{\n\t\tcollectionSchema,\n\t\topenapi3.NewSchemaRef(\"\", collectionsSchema),\n\t}\n\n\tcollectionsResponse := openapi3.NewResponse().\n\t\tWithDescription(\"Collection(s) with matching name, schema id, or version id.\").\n\t\tWithJSONSchema(collectionResponseSchema)\n\n\tcollectionDescribe := openapi3.NewOperation()\n\tcollectionDescribe.OperationID = \"collection_describe\"\n\tcollectionDescribe.Description = \"Introspect collection(s) by name, schema id, or version id.\"\n\tcollectionDescribe.Tags = []string{\"collection\"}\n\tcollectionDescribe.AddParameter(collectionNameQueryParam)\n\tcollectionDescribe.AddParameter(collectionSchemaRootQueryParam)\n\tcollectionDescribe.AddParameter(collectionVersionIdQueryParam)\n\tcollectionDescribe.AddParameter(collectionGetInactiveQueryParam)\n\tcollectionDescribe.AddResponse(200, collectionsResponse)\n\tcollectionDescribe.Responses.Set(\"400\", errorResponse)\n\n\tviewRefresh := openapi3.NewOperation()\n\tviewRefresh.OperationID = \"view_refresh\"\n\tviewRefresh.Description = \"Refresh view(s) by name, schema id, or version id.\"\n\tviewRefresh.Tags = []string{\"view\"}\n\tviewRefresh.AddParameter(collectionNameQueryParam)\n\tviewRefresh.AddParameter(collectionSchemaRootQueryParam)\n\tviewRefresh.AddParameter(collectionVersionIdQueryParam)\n\tviewRefresh.AddParameter(collectionGetInactiveQueryParam)\n\tviewRefresh.Responses = openapi3.NewResponses()\n\tviewRefresh.Responses.Set(\"200\", successResponse)\n\tviewRefresh.Responses.Set(\"400\", errorResponse)\n\n\tpatchCollection := openapi3.NewOperation()\n\tpatchCollection.OperationID = \"patch_collection\"\n\tpatchCollection.Description = \"Update collection definitions\"\n\tpatchCollection.Tags = []string{\"collection\"}\n\tpatchCollection.RequestBody = &openapi3.RequestBodyRef{\n\t\tValue: openapi3.NewRequestBody().WithJSONSchema(openapi3.NewStringSchema()),\n\t}\n\tpatchCollection.Responses = openapi3.NewResponses()\n\tpatchCollection.Responses.Set(\"200\", successResponse)\n\tpatchCollection.Responses.Set(\"400\", errorResponse)\n\n\tcollectionDefinitionsSchema := openapi3.NewArraySchema()\n\tcollectionDefinitionsSchema.Items = collectionDefinitionSchema\n\n\taddViewResponseSchema := openapi3.NewOneOfSchema()\n\taddViewResponseSchema.OneOf = openapi3.SchemaRefs{\n\t\tcollectionDefinitionSchema,\n\t\topenapi3.NewSchemaRef(\"\", collectionDefinitionsSchema),\n\t}\n\n\taddViewResponse := openapi3.NewResponse().\n\t\tWithDescription(\"The created collection and embedded schemas for the added view.\").\n\t\tWithJSONSchema(addViewResponseSchema)\n\n\taddViewRequest := openapi3.NewRequestBody().\n\t\tWithRequired(true).\n\t\tWithJSONSchemaRef(addViewSchema)\n\n\tviews := openapi3.NewOperation()\n\tviews.OperationID = \"view\"\n\tviews.Description = \"Manage database views.\"\n\tviews.Tags = []string{\"view\"}\n\tviews.RequestBody = &openapi3.RequestBodyRef{\n\t\tValue: addViewRequest,\n\t}\n\tviews.AddResponse(200, addViewResponse)\n\tviews.Responses.Set(\"400\", errorResponse)\n\n\tsetMigrationRequest := openapi3.NewRequestBody().\n\t\tWithRequired(true).\n\t\tWithJSONSchemaRef(lensConfigSchema)\n\n\tsetMigration := openapi3.NewOperation()\n\tsetMigration.OperationID = \"lens_set_migration\"\n\tsetMigration.Description = \"Add a new lens migration\"\n\tsetMigration.Tags = []string{\"lens\"}\n\tsetMigration.RequestBody = &openapi3.RequestBodyRef{\n\t\tValue: setMigrationRequest,\n\t}\n\tsetMigration.Responses = openapi3.NewResponses()\n\tsetMigration.Responses.Set(\"200\", successResponse)\n\tsetMigration.Responses.Set(\"400\", errorResponse)\n\n\tschemaNameQueryParam := openapi3.NewQueryParameter(\"name\").\n\t\tWithDescription(\"Schema name\").\n\t\tWithSchema(openapi3.NewStringSchema())\n\tschemaSchemaRootQueryParam := openapi3.NewQueryParameter(\"root\").\n\t\tWithDescription(\"Schema root\").\n\t\tWithSchema(openapi3.NewStringSchema())\n\tschemaVersionIDQueryParam := openapi3.NewQueryParameter(\"version_id\").\n\t\tWithDescription(\"Schema version id\").\n\t\tWithSchema(openapi3.NewStringSchema())\n\n\tschemasSchema := openapi3.NewArraySchema()\n\tschemasSchema.Items = schemaSchema\n\n\tschemaResponseSchema := openapi3.NewOneOfSchema()\n\tschemaResponseSchema.OneOf = openapi3.SchemaRefs{\n\t\tschemaSchema,\n\t\topenapi3.NewSchemaRef(\"\", schemasSchema),\n\t}\n\n\tschemaResponse := openapi3.NewResponse().\n\t\tWithDescription(\"Schema(s) with matching name, schema id, or version id.\").\n\t\tWithJSONSchema(schemaResponseSchema)\n\n\tschemaDescribe := openapi3.NewOperation()\n\tschemaDescribe.OperationID = \"schema_describe\"\n\tschemaDescribe.Description = \"Introspect schema(s) by name, schema root, or version id.\"\n\tschemaDescribe.Tags = []string{\"schema\"}\n\tschemaDescribe.AddParameter(schemaNameQueryParam)\n\tschemaDescribe.AddParameter(schemaSchemaRootQueryParam)\n\tschemaDescribe.AddParameter(schemaVersionIDQueryParam)\n\tschemaDescribe.AddResponse(200, schemaResponse)\n\tschemaDescribe.Responses.Set(\"400\", errorResponse)\n\n\tgraphQLRequest := openapi3.NewRequestBody().\n\t\tWithContent(openapi3.NewContentWithJSONSchemaRef(graphQLRequestSchema))\n\n\tgraphQLResponse := openapi3.NewResponse().\n\t\tWithDescription(\"GraphQL response\").\n\t\tWithContent(openapi3.NewContentWithJSONSchema(graphQLResponseSchema))\n\n\tgraphQLPost := openapi3.NewOperation()\n\tgraphQLPost.Description = \"GraphQL POST endpoint\"\n\tgraphQLPost.OperationID = \"graphql_post\"\n\tgraphQLPost.Tags = []string{\"graphql\"}\n\tgraphQLPost.RequestBody = &openapi3.RequestBodyRef{\n\t\tValue: graphQLRequest,\n\t}\n\tgraphQLPost.AddResponse(200, graphQLResponse)\n\tgraphQLPost.Responses.Set(\"400\", errorResponse)\n\n\tgraphQLQueryParam := openapi3.NewQueryParameter(\"query\").\n\t\tWithSchema(openapi3.NewStringSchema())\n\n\tgraphQLGet := openapi3.NewOperation()\n\tgraphQLGet.Description = \"GraphQL GET endpoint\"\n\tgraphQLGet.OperationID = \"graphql_get\"\n\tgraphQLGet.Tags = []string{\"graphql\"}\n\tgraphQLGet.AddParameter(graphQLQueryParam)\n\tgraphQLGet.AddResponse(200, graphQLResponse)\n\tgraphQLGet.Responses.Set(\"400\", errorResponse)\n\n\tdebugDump := openapi3.NewOperation()\n\tdebugDump.Description = \"Dump database\"\n\tdebugDump.OperationID = \"debug_dump\"\n\tdebugDump.Tags = []string{\"debug\"}\n\tdebugDump.Responses = openapi3.NewResponses()\n\tdebugDump.Responses.Set(\"200\", successResponse)\n\tdebugDump.Responses.Set(\"400\", errorResponse)\n\n\tidentityResponse := openapi3.NewResponse().\n\t\tWithDescription(\"Identity\").\n\t\tWithJSONSchemaRef(identitySchema)\n\n\tnodeIdentity := openapi3.NewOperation()\n\tnodeIdentity.OperationID = \"node_identity\"\n\tnodeIdentity.Description = \"Get node's public identity\"\n\tnodeIdentity.Tags = []string{\"node\", \"identity\"}\n\tnodeIdentity.AddResponse(200, identityResponse)\n\tnodeIdentity.Responses.Set(\"400\", errorResponse)\n\n\trouter.AddRoute(\"/backup/export\", http.MethodPost, backupExport, h.BasicExport)\n\trouter.AddRoute(\"/backup/import\", http.MethodPost, backupImport, h.BasicImport)\n\trouter.AddRoute(\"/collections\", http.MethodGet, collectionDescribe, h.GetCollection)\n\trouter.AddRoute(\"/collections\", http.MethodPatch, patchCollection, h.PatchCollection)\n\trouter.AddRoute(\"/view\", http.MethodPost, views, h.AddView)\n\trouter.AddRoute(\"/view/refresh\", http.MethodPost, viewRefresh, h.RefreshViews)\n\trouter.AddRoute(\"/graphql\", http.MethodGet, graphQLGet, h.ExecRequest)\n\trouter.AddRoute(\"/graphql\", http.MethodPost, graphQLPost, h.ExecRequest)\n\trouter.AddRoute(\"/debug/dump\", http.MethodGet, debugDump, h.PrintDump)\n\trouter.AddRoute(\"/schema\", http.MethodPost, addSchema, h.AddSchema)\n\trouter.AddRoute(\"/schema\", http.MethodPatch, patchSchema, h.PatchSchema)\n\trouter.AddRoute(\"/schema\", http.MethodGet, schemaDescribe, h.GetSchema)\n\trouter.AddRoute(\"/schema/default\", http.MethodPost, setActiveSchemaVersion, h.SetActiveSchemaVersion)\n\trouter.AddRoute(\"/lens\", http.MethodPost, setMigration, h.SetMigration)\n\trouter.AddRoute(\"/node/identity\", http.MethodGet, nodeIdentity, h.GetNodeIdentity)\n}\n","raw_issue_7":"{\n  \"fingerprints\": {\n    \"matchBasedId/v1\": \"requires login\"\n  },\n  \"locations\": [\n    {\n      \"physicalLocation\": {\n        \"artifactLocation\": {\n          \"uri\": \"internal/db/collection_index.go\",\n          \"uriBaseId\": \"%SRCROOT%\"\n        },\n        \"region\": {\n          \"endColumn\": 4,\n          \"endLine\": 79,\n          \"snippet\": {\n            \"text\": \"\\t\\tindexKey, err := keys.NewCollectionIndexKeyFromString(indexKeys[i])\\n\\t\\tif err != nil {\\n\\t\\t\\treturn nil, NewErrInvalidStoredIndexKey(indexKey.ToString())\\n\\t\\t}\"\n          },\n          \"startColumn\": 3,\n          \"startLine\": 76\n        }\n      }\n    }\n  ],\n  \"message\": {\n    \"text\": \"Variable `indexKey` is likely modified and later used on error. In some cases this could result  in panics due to a nil dereference\"\n  },\n  \"properties\": {},\n  \"ruleId\": \"trailofbits.go.invalid-usage-of-modified-variable.invalid-usage-of-modified-variable\",\n  \"id\": \"7\",\n  \"level\": \"warning\"\n}","internal/db/collection_index.go":"// Copyright 2023 Democratized Data Foundation\n//\n// Use of this software is governed by the Business Source License\n// included in the file licenses/BSL.txt.\n//\n// As of the Change Date specified in that file, in accordance with\n// the Business Source License, use of this software will be governed\n// by the Apache License, Version 2.0, included in the file\n// licenses/APL.txt.\n\npackage db\n\nimport (\n\t\"context\"\n\t\"encoding/json\"\n\t\"errors\"\n\t\"fmt\"\n\t\"strconv\"\n\t\"strings\"\n\n\t\"github.com/sourcenetwork/immutable\"\n\n\t\"github.com/sourcenetwork/defradb/acp/identity\"\n\t\"github.com/sourcenetwork/defradb/client\"\n\t\"github.com/sourcenetwork/defradb/client/request\"\n\t\"github.com/sourcenetwork/defradb/datastore\"\n\t\"github.com/sourcenetwork/defradb/internal/db/base\"\n\t\"github.com/sourcenetwork/defradb/internal/db/description\"\n\t\"github.com/sourcenetwork/defradb/internal/db/fetcher\"\n\t\"github.com/sourcenetwork/defradb/internal/keys\"\n\t\"github.com/sourcenetwork/defradb/internal/request/graphql/schema\"\n)\n\n// createCollectionIndex creates a new collection index and saves it to the database in its system store.\nfunc (db *DB) createCollectionIndex(\n\tctx context.Context,\n\tcollectionName string,\n\tdesc client.IndexDescriptionCreateRequest,\n) (client.IndexDescription, error) {\n\tcol, err := db.getCollectionByName(ctx, collectionName)\n\tif err != nil {\n\t\treturn client.IndexDescription{}, NewErrCanNotReadCollection(collectionName, err)\n\t}\n\treturn col.CreateIndex(ctx, desc)\n}\n\nfunc (db *DB) dropCollectionIndex(\n\tctx context.Context,\n\tcollectionName, indexName string,\n) error {\n\tcol, err := db.getCollectionByName(ctx, collectionName)\n\tif err != nil {\n\t\treturn NewErrCanNotReadCollection(collectionName, err)\n\t}\n\treturn col.DropIndex(ctx, indexName)\n}\n\n// getAllIndexDescriptions returns all the index descriptions in the database.\nfunc (db *DB) getAllIndexDescriptions(\n\tctx context.Context,\n) (map[client.CollectionName][]client.IndexDescription, error) {\n\t// callers of this function must set a context transaction\n\ttxn := mustGetContextTxn(ctx)\n\tprefix := keys.NewCollectionIndexKey(immutable.None[uint32](), \"\")\n\n\tindexKeys, indexDescriptions, err := datastore.DeserializePrefix[client.IndexDescription](ctx,\n\t\tprefix.ToString(), txn.Systemstore())\n\n\tif err != nil {\n\t\treturn nil, err\n\t}\n\n\tindexes := make(map[client.CollectionName][]client.IndexDescription)\n\n\tfor i := range indexKeys {\n\t\tindexKey, err := keys.NewCollectionIndexKeyFromString(indexKeys[i])\n\t\tif err != nil {\n\t\t\treturn nil, NewErrInvalidStoredIndexKey(indexKey.ToString())\n\t\t}\n\n\t\tcol, err := description.GetCollectionByID(ctx, txn, indexKey.CollectionID.Value())\n\t\tif err != nil {\n\t\t\treturn nil, err\n\t\t}\n\n\t\tindexes[col.Name.Value()] = append(\n\t\t\tindexes[col.Name.Value()],\n\t\t\tindexDescriptions[i],\n\t\t)\n\t}\n\n\treturn indexes, nil\n}\n\nfunc (db *DB) fetchCollectionIndexDescriptions(\n\tctx context.Context,\n\tcolID uint32,\n) ([]client.IndexDescription, error) {\n\t// callers of this function must set a context transaction\n\ttxn := mustGetContextTxn(ctx)\n\tprefix := keys.NewCollectionIndexKey(immutable.Some(colID), \"\")\n\t_, indexDescriptions, err := datastore.DeserializePrefix[client.IndexDescription](\n\t\tctx,\n\t\tprefix.ToString(),\n\t\ttxn.Systemstore(),\n\t)\n\tif err != nil {\n\t\treturn nil, err\n\t}\n\treturn indexDescriptions, nil\n}\n\nfunc (c *collection) updateDocIndex(ctx context.Context, oldDoc, newDoc *client.Document) error {\n\terr := c.deleteIndexedDoc(ctx, oldDoc)\n\tif err != nil {\n\t\treturn err\n\t}\n\n\treturn c.indexNewDoc(ctx, newDoc)\n}\n\nfunc (c *collection) indexNewDoc(ctx context.Context, doc *client.Document) error {\n\terr := c.loadIndexes(ctx)\n\tif err != nil {\n\t\treturn err\n\t}\n\t// callers of this function must set a context transaction\n\ttxn := mustGetContextTxn(ctx)\n\tfor _, index := range c.indexes {\n\t\terr = index.Save(ctx, txn, doc)\n\t\tif err != nil {\n\t\t\treturn err\n\t\t}\n\t}\n\treturn nil\n}\n\nfunc (c *collection) updateIndexedDoc(\n\tctx context.Context,\n\tdoc *client.Document,\n) error {\n\terr := c.loadIndexes(ctx)\n\tif err != nil {\n\t\treturn err\n\t}\n\t// TODO-ACP: https://github.com/sourcenetwork/defradb/issues/2365 - ACP \u003c> Indexing, possibly also check\n\t// and handle the case of when oldDoc == nil (will be nil if inaccessible document).\n\toldDoc, err := c.get(\n\t\tctx,\n\t\tc.getPrimaryKeyFromDocID(doc.ID()),\n\t\tc.Definition().CollectIndexedFields(),\n\t\tfalse,\n\t)\n\tif err != nil {\n\t\treturn err\n\t}\n\ttxn := mustGetContextTxn(ctx)\n\tfor _, index := range c.indexes {\n\t\terr = index.Update(ctx, txn, oldDoc, doc)\n\t\tif err != nil {\n\t\t\treturn err\n\t\t}\n\t}\n\treturn nil\n}\n\nfunc (c *collection) deleteIndexedDoc(\n\tctx context.Context,\n\tdoc *client.Document,\n) error {\n\terr := c.loadIndexes(ctx)\n\tif err != nil {\n\t\treturn err\n\t}\n\ttxn := mustGetContextTxn(ctx)\n\tfor _, index := range c.indexes {\n\t\terr = index.Delete(ctx, txn, doc)\n\t\tif err != nil {\n\t\t\treturn err\n\t\t}\n\t}\n\treturn nil\n}\n\n// deleteIndexedDocWithID deletes an indexed document with the provided document ID.\nfunc (c *collection) deleteIndexedDocWithID(\n\tctx context.Context,\n\tdocID client.DocID,\n) error {\n\t// we need to fetch the document to delete it from the indexes, because in order to do so\n\t// we need to know the values of the fields that are indexed.\n\tdoc, err := c.get(\n\t\tctx,\n\t\tc.getPrimaryKeyFromDocID(docID),\n\t\tc.Definition().CollectIndexedFields(),\n\t\tfalse,\n\t)\n\tif err != nil {\n\t\treturn err\n\t}\n\treturn c.deleteIndexedDoc(ctx, doc)\n}\n\n// CreateIndex creates a new index on the collection.\n//\n// If the index name is empty, a name will be automatically generated.\n// Otherwise its uniqueness will be checked against existing indexes and\n// it will be validated with `schema.IsValidIndexName` method.\n//\n// The provided index description must include at least one field with\n// a name that exists in the collection schema.\n// Also it's `ID` field must be zero. It will be assigned a unique\n// incremental value by the database.\n//\n// The index description will be stored in the system store.\n//\n// Once finished, if there are existing documents in the collection,\n// the documents will be indexed by the new index.\nfunc (c *collection) CreateIndex(\n\tctx context.Context,\n\tdesc client.IndexDescriptionCreateRequest,\n) (client.IndexDescription, error) {\n\tctx, span := tracer.Start(ctx)\n\tdefer span.End()\n\n\tctx, txn, err := ensureContextTxn(ctx, c.db, false)\n\tif err != nil {\n\t\treturn client.IndexDescription{}, err\n\t}\n\tdefer txn.Discard(ctx)\n\n\tindex, err := c.createIndex(ctx, desc)\n\tif err != nil {\n\t\treturn client.IndexDescription{}, err\n\t}\n\treturn index.Description(), txn.Commit(ctx)\n}\n\nfunc (c *collection) createIndex(\n\tctx context.Context,\n\tdesc client.IndexDescriptionCreateRequest,\n) (CollectionIndex, error) {\n\tif desc.Name != \"\" && !schema.IsValidIndexName(desc.Name) {\n\t\treturn nil, schema.NewErrIndexWithInvalidName(\"!\")\n\t}\n\terr := validateIndexDescription(desc)\n\tif err != nil {\n\t\treturn nil, err\n\t}\n\n\terr = c.checkExistingFieldsAndAdjustRelFieldNames(desc.Fields)\n\tif err != nil {\n\t\treturn nil, err\n\t}\n\n\tindexKey, err := c.generateIndexNameIfNeededAndCreateKey(ctx, &desc)\n\tif err != nil {\n\t\treturn nil, err\n\t}\n\n\tcolSeq, err := c.db.getSequence(\n\t\tctx,\n\t\tkeys.NewIndexIDSequenceKey(c.Description().RootID),\n\t)\n\tif err != nil {\n\t\treturn nil, err\n\t}\n\tcolID, err := colSeq.next(ctx)\n\tif err != nil {\n\t\treturn nil, err\n\t}\n\n\tdescWithID := client.IndexDescription{\n\t\tName:   desc.Name,\n\t\tID:     uint32(colID),\n\t\tFields: desc.Fields,\n\t\tUnique: desc.Unique,\n\t}\n\n\tbuf, err := json.Marshal(descWithID)\n\tif err != nil {\n\t\treturn nil, err\n\t}\n\n\ttxn := mustGetContextTxn(ctx)\n\terr = txn.Systemstore().Put(ctx, indexKey.ToDS(), buf)\n\tif err != nil {\n\t\treturn nil, err\n\t}\n\tcolIndex, err := NewCollectionIndex(c, descWithID)\n\tif err != nil {\n\t\treturn nil, err\n\t}\n\tc.def.Description.Indexes = append(c.def.Description.Indexes, colIndex.Description())\n\tc.indexes = append(c.indexes, colIndex)\n\terr = c.indexExistingDocs(ctx, colIndex)\n\tif err != nil {\n\t\tremoveErr := colIndex.RemoveAll(ctx, txn)\n\t\treturn nil, errors.Join(err, removeErr)\n\t}\n\treturn colIndex, nil\n}\n\nfunc (c *collection) iterateAllDocs(\n\tctx context.Context,\n\tfields []client.FieldDefinition,\n\texec func(doc *client.Document) error,\n) error {\n\ttxn := mustGetContextTxn(ctx)\n\n\tdf := c.newFetcher()\n\terr := df.Init(\n\t\tctx,\n\t\tidentity.FromContext(ctx),\n\t\ttxn,\n\t\tc.db.acp,\n\t\timmutable.None[client.IndexDescription](),\n\t\tc,\n\t\tfields,\n\t\tnil,\n\t\tnil,\n\t\tfalse,\n\t)\n\tif err != nil {\n\t\treturn errors.Join(err, df.Close())\n\t}\n\tprefix := base.MakeDataStoreKeyWithCollectionDescription(c.Description())\n\terr = df.Start(ctx, prefix)\n\tif err != nil {\n\t\treturn errors.Join(err, df.Close())\n\t}\n\n\tfor {\n\t\tencodedDoc, _, err := df.FetchNext(ctx)\n\t\tif err != nil {\n\t\t\treturn errors.Join(err, df.Close())\n\t\t}\n\t\tif encodedDoc == nil {\n\t\t\tbreak\n\t\t}\n\n\t\tdoc, err := fetcher.Decode(encodedDoc, c.Definition())\n\t\tif err != nil {\n\t\t\treturn errors.Join(err, df.Close())\n\t\t}\n\n\t\terr = exec(doc)\n\t\tif err != nil {\n\t\t\treturn errors.Join(err, df.Close())\n\t\t}\n\t}\n\n\treturn df.Close()\n}\n\nfunc (c *collection) indexExistingDocs(\n\tctx context.Context,\n\tindex CollectionIndex,\n) error {\n\tfields := make([]client.FieldDefinition, 0, 1)\n\tfor _, field := range index.Description().Fields {\n\t\tcolField, ok := c.Definition().GetFieldByName(field.Name)\n\t\tif ok {\n\t\t\tfields = append(fields, colField)\n\t\t}\n\t}\n\ttxn := mustGetContextTxn(ctx)\n\treturn c.iterateAllDocs(ctx, fields, func(doc *client.Document) error {\n\t\treturn index.Save(ctx, txn, doc)\n\t})\n}\n\n// DropIndex removes an index from the collection.\n//\n// The index will be removed from the system store.\n//\n// All index artifacts for existing documents related the index will be removed.\nfunc (c *collection) DropIndex(ctx context.Context, indexName string) error {\n\tctx, span := tracer.Start(ctx)\n\tdefer span.End()\n\n\tctx, txn, err := ensureContextTxn(ctx, c.db, false)\n\tif err != nil {\n\t\treturn err\n\t}\n\tdefer txn.Discard(ctx)\n\n\terr = c.dropIndex(ctx, indexName)\n\tif err != nil {\n\t\treturn err\n\t}\n\treturn txn.Commit(ctx)\n}\n\nfunc (c *collection) dropIndex(ctx context.Context, indexName string) error {\n\terr := c.loadIndexes(ctx)\n\tif err != nil {\n\t\treturn err\n\t}\n\ttxn := mustGetContextTxn(ctx)\n\n\tvar didFind bool\n\tfor i := range c.indexes {\n\t\tif c.indexes[i].Name() == indexName {\n\t\t\terr = c.indexes[i].RemoveAll(ctx, txn)\n\t\t\tif err != nil {\n\t\t\t\treturn err\n\t\t\t}\n\t\t\tc.indexes = append(c.indexes[:i], c.indexes[i+1:]...)\n\t\t\tdidFind = true\n\t\t\tbreak\n\t\t}\n\t}\n\tif !didFind {\n\t\treturn NewErrIndexWithNameDoesNotExists(indexName)\n\t}\n\n\tfor i := range c.Description().Indexes {\n\t\tif c.Description().Indexes[i].Name == indexName {\n\t\t\tc.def.Description.Indexes = append(c.Description().Indexes[:i], c.Description().Indexes[i+1:]...)\n\t\t\tbreak\n\t\t}\n\t}\n\tkey := keys.NewCollectionIndexKey(immutable.Some(c.Description().RootID), indexName)\n\terr = txn.Systemstore().Delete(ctx, key.ToDS())\n\tif err != nil {\n\t\treturn err\n\t}\n\n\treturn nil\n}\n\nfunc (c *collection) dropAllIndexes(ctx context.Context) error {\n\t// callers of this function must set a context transaction\n\ttxn := mustGetContextTxn(ctx)\n\tprefix := keys.NewCollectionIndexKey(immutable.Some(c.Description().RootID), \"\")\n\n\tkeys, err := datastore.FetchKeysForPrefix(ctx, prefix.ToString(), txn.Systemstore())\n\tif err != nil {\n\t\treturn err\n\t}\n\n\tfor _, key := range keys {\n\t\terr = txn.Systemstore().Delete(ctx, key)\n\t\tif err != nil {\n\t\t\treturn err\n\t\t}\n\t}\n\n\treturn err\n}\n\nfunc (c *collection) loadIndexes(ctx context.Context) error {\n\tindexDescriptions, err := c.db.fetchCollectionIndexDescriptions(ctx, c.Description().RootID)\n\tif err != nil {\n\t\treturn err\n\t}\n\tcolIndexes := make([]CollectionIndex, 0, len(indexDescriptions))\n\tfor _, indexDesc := range indexDescriptions {\n\t\tindex, err := NewCollectionIndex(c, indexDesc)\n\t\tif err != nil {\n\t\t\treturn err\n\t\t}\n\t\tcolIndexes = append(colIndexes, index)\n\t}\n\tc.def.Description.Indexes = indexDescriptions\n\tc.indexes = colIndexes\n\treturn nil\n}\n\n// GetIndexes returns all indexes for the collection.\nfunc (c *collection) GetIndexes(ctx context.Context) ([]client.IndexDescription, error) {\n\tctx, span := tracer.Start(ctx)\n\tdefer span.End()\n\n\tctx, txn, err := ensureContextTxn(ctx, c.db, false)\n\tif err != nil {\n\t\treturn nil, err\n\t}\n\tdefer txn.Discard(ctx)\n\n\terr = c.loadIndexes(ctx)\n\tif err != nil {\n\t\treturn nil, err\n\t}\n\treturn c.Description().Indexes, nil\n}\n\n// checkExistingFieldsAndAdjustRelFieldNames checks if the fields in the index description\n// exist in the collection schema.\n// If a field is a relation, it will be adjusted to relation id field name, a.k.a. `field_name + _id`.\nfunc (c *collection) checkExistingFieldsAndAdjustRelFieldNames(\n\tfields []client.IndexedFieldDescription,\n) error {\n\tfor i := range fields {\n\t\tfield, found := c.Schema().GetFieldByName(fields[i].Name)\n\t\tif !found {\n\t\t\treturn NewErrNonExistingFieldForIndex(fields[i].Name)\n\t\t}\n\t\tif field.Kind.IsObject() {\n\t\t\tfields[i].Name = fields[i].Name + request.RelatedObjectID\n\t\t}\n\t}\n\treturn nil\n}\n\nfunc (c *collection) generateIndexNameIfNeededAndCreateKey(\n\tctx context.Context,\n\tdesc *client.IndexDescriptionCreateRequest,\n) (keys.CollectionIndexKey, error) {\n\t// callers of this function must set a context transaction\n\ttxn := mustGetContextTxn(ctx)\n\n\tvar indexKey keys.CollectionIndexKey\n\tif desc.Name == \"\" {\n\t\tnameIncrement := 1\n\t\tfor {\n\t\t\tdesc.Name = generateIndexName(c, desc.Fields, nameIncrement)\n\t\t\tindexKey = keys.NewCollectionIndexKey(immutable.Some(c.Description().RootID), desc.Name)\n\t\t\texists, err := txn.Systemstore().Has(ctx, indexKey.ToDS())\n\t\t\tif err != nil {\n\t\t\t\treturn keys.CollectionIndexKey{}, err\n\t\t\t}\n\t\t\tif !exists {\n\t\t\t\tbreak\n\t\t\t}\n\t\t\tnameIncrement++\n\t\t}\n\t} else {\n\t\tindexKey = keys.NewCollectionIndexKey(immutable.Some(c.Description().RootID), desc.Name)\n\t\texists, err := txn.Systemstore().Has(ctx, indexKey.ToDS())\n\t\tif err != nil {\n\t\t\treturn keys.CollectionIndexKey{}, err\n\t\t}\n\t\tif exists {\n\t\t\treturn keys.CollectionIndexKey{}, NewErrIndexWithNameAlreadyExists(desc.Name)\n\t\t}\n\t}\n\treturn indexKey, nil\n}\n\nfunc validateIndexDescription(desc client.IndexDescriptionCreateRequest) error {\n\tif len(desc.Fields) == 0 {\n\t\treturn ErrIndexMissingFields\n\t}\n\tfor i := range desc.Fields {\n\t\tif desc.Fields[i].Name == \"\" {\n\t\t\treturn ErrIndexFieldMissingName\n\t\t}\n\t}\n\treturn nil\n}\n\nfunc generateIndexName(col client.Collection, fields []client.IndexedFieldDescription, inc int) string {\n\tsb := strings.Builder{}\n\t// at the moment we support only single field indexes that can be stored only in\n\t// ascending order. This will change once we introduce composite indexes.\n\tdirection := \"ASC\"\n\tif col.Name().HasValue() {\n\t\tsb.WriteString(col.Name().Value())\n\t} else {\n\t\tsb.WriteString(fmt.Sprint(col.Description().RootID))\n\t}\n\tsb.WriteByte('_')\n\t// we can safely assume that there is at least one field in the slice\n\t// because we validate it before calling this function\n\tsb.WriteString(fields[0].Name)\n\tsb.WriteByte('_')\n\tsb.WriteString(direction)\n\tif inc > 1 {\n\t\tsb.WriteByte('_')\n\t\tsb.WriteString(strconv.Itoa(inc))\n\t}\n\treturn sb.String()\n}\n","raw_issue_8":"{\n  \"fingerprints\": {\n    \"matchBasedId/v1\": \"requires login\"\n  },\n  \"locations\": [\n    {\n      \"physicalLocation\": {\n        \"artifactLocation\": {\n          \"uri\": \"internal/keys/datastore_doc.go\",\n          \"uriBaseId\": \"%SRCROOT%\"\n        },\n        \"region\": {\n          \"endColumn\": 29,\n          \"endLine\": 202,\n          \"snippet\": {\n            \"text\": \"\\tfieldID, err := strconv.Atoi(k.FieldID)\\n\\tif err != nil {\\n\\t\\treturn 0, NewErrFailedToGetFieldIdOfKey(err)\\n\\t}\\n\\treturn uint32(fieldID), nil\"\n          },\n          \"startColumn\": 2,\n          \"startLine\": 198\n        }\n      }\n    }\n  ],\n  \"message\": {\n    \"text\": \"Downcasting or changing sign of an integer with `uint32` method\"\n  },\n  \"properties\": {},\n  \"ruleId\": \"trailofbits.go.string-to-int-signedness-cast.string-to-int-signedness-cast\",\n  \"id\": \"8\",\n  \"level\": \"warning\"\n}","internal/keys/datastore_doc.go":"// Copyright 2024 Democratized Data Foundation\n//\n// Use of this software is governed by the Business Source License\n// included in the file licenses/BSL.txt.\n//\n// As of the Change Date specified in that file, in accordance with\n// the Business Source License, use of this software will be governed\n// by the Apache License, Version 2.0, included in the file\n// licenses/APL.txt.\n\npackage keys\n\nimport (\n\t\"strconv\"\n\n\tds \"github.com/ipfs/go-datastore\"\n\n\t\"github.com/sourcenetwork/defradb/client\"\n\t\"github.com/sourcenetwork/defradb/internal/encoding\"\n)\n\n// InstanceType is a type that represents the type of instance.\ntype InstanceType string\n\nconst (\n\t// ValueKey is a type that represents a value instance.\n\tValueKey = InstanceType(\"v\")\n\t// PriorityKey is a type that represents a priority instance.\n\tPriorityKey = InstanceType(\"p\")\n\t// DeletedKey is a type that represents a deleted document.\n\tDeletedKey = InstanceType(\"d\")\n\n\tDATASTORE_DOC_VERSION_FIELD_ID = \"v\"\n)\n\n// DataStoreKey is a type that represents a key in the database.\ntype DataStoreKey struct {\n\tCollectionRootID uint32\n\tInstanceType     InstanceType\n\tDocID            string\n\tFieldID          string\n}\n\nvar _ Walkable = (*DataStoreKey)(nil)\n\n// Creates a new DataStoreKey from a string as best as it can,\n// splitting the input using '/' as a field deliminator.  It assumes\n// that the input string is in the following format:\n//\n// /[CollectionRootId]/[InstanceType]/[DocID]/[FieldId]\n//\n// Any properties before the above (assuming a '/' deliminator) are ignored\nfunc NewDataStoreKey(key string) (DataStoreKey, error) {\n\treturn DecodeDataStoreKey([]byte(key))\n}\n\nfunc MustNewDataStoreKey(key string) DataStoreKey {\n\tdsKey, err := NewDataStoreKey(key)\n\tif err != nil {\n\t\tpanic(err)\n\t}\n\treturn dsKey\n}\n\nfunc DataStoreKeyFromDocID(docID client.DocID) DataStoreKey {\n\treturn DataStoreKey{\n\t\tDocID: docID.String(),\n\t}\n}\n\nfunc (k DataStoreKey) WithValueFlag() DataStoreKey {\n\tnewKey := k\n\tnewKey.InstanceType = ValueKey\n\treturn newKey\n}\n\nfunc (k DataStoreKey) WithPriorityFlag() DataStoreKey {\n\tnewKey := k\n\tnewKey.InstanceType = PriorityKey\n\treturn newKey\n}\n\nfunc (k DataStoreKey) WithDeletedFlag() DataStoreKey {\n\tnewKey := k\n\tnewKey.InstanceType = DeletedKey\n\treturn newKey\n}\n\nfunc (k DataStoreKey) WithCollectionRoot(colRoot uint32) DataStoreKey {\n\tnewKey := k\n\tnewKey.CollectionRootID = colRoot\n\treturn newKey\n}\n\nfunc (k DataStoreKey) WithDocID(docID string) DataStoreKey {\n\tnewKey := k\n\tnewKey.DocID = docID\n\treturn newKey\n}\n\nfunc (k DataStoreKey) WithInstanceInfo(key DataStoreKey) DataStoreKey {\n\tnewKey := k\n\tnewKey.DocID = key.DocID\n\tnewKey.FieldID = key.FieldID\n\tnewKey.InstanceType = key.InstanceType\n\treturn newKey\n}\n\nfunc (k DataStoreKey) WithFieldID(fieldID string) DataStoreKey {\n\tnewKey := k\n\tnewKey.FieldID = fieldID\n\treturn newKey\n}\n\nfunc (k DataStoreKey) ToHeadStoreKey() HeadstoreDocKey {\n\treturn HeadstoreDocKey{\n\t\tDocID:   k.DocID,\n\t\tFieldID: k.FieldID,\n\t}\n}\n\nfunc (k DataStoreKey) ToString() string {\n\treturn string(k.Bytes())\n}\n\nfunc (k DataStoreKey) Bytes() []byte {\n\treturn EncodeDataStoreKey(&k)\n}\n\nfunc (k DataStoreKey) ToDS() ds.Key {\n\treturn ds.NewKey(k.ToString())\n}\n\nfunc (k DataStoreKey) PrettyPrint() string {\n\tvar result string\n\n\tif k.CollectionRootID != 0 {\n\t\tresult = result + \"/\" + strconv.Itoa(int(k.CollectionRootID))\n\t}\n\tif k.InstanceType != \"\" {\n\t\tresult = result + \"/\" + string(k.InstanceType)\n\t}\n\tif k.DocID != \"\" {\n\t\tresult = result + \"/\" + k.DocID\n\t}\n\tif k.FieldID != \"\" {\n\t\tresult = result + \"/\" + k.FieldID\n\t}\n\n\treturn result\n}\n\nfunc (k DataStoreKey) Equal(other DataStoreKey) bool {\n\treturn k.CollectionRootID == other.CollectionRootID &&\n\t\tk.DocID == other.DocID &&\n\t\tk.FieldID == other.FieldID &&\n\t\tk.InstanceType == other.InstanceType\n}\n\nfunc (k DataStoreKey) ToPrimaryDataStoreKey() PrimaryDataStoreKey {\n\treturn PrimaryDataStoreKey{\n\t\tCollectionRootID: k.CollectionRootID,\n\t\tDocID:            k.DocID,\n\t}\n}\n\n// PrefixEnd determines the end key given key as a prefix, that is the key that sorts precisely\n// behind all keys starting with prefix: \"1\" is added to the final byte and the carry propagated.\n// The special cases of nil and KeyMin always returns KeyMax.\nfunc (k DataStoreKey) PrefixEnd() Walkable {\n\tnewKey := k\n\n\tif k.FieldID != \"\" {\n\t\tnewKey.FieldID = string(bytesPrefixEnd([]byte(k.FieldID)))\n\t\treturn newKey\n\t}\n\tif k.DocID != \"\" {\n\t\tnewKey.DocID = string(bytesPrefixEnd([]byte(k.DocID)))\n\t\treturn newKey\n\t}\n\tif k.InstanceType != \"\" {\n\t\tnewKey.InstanceType = InstanceType(bytesPrefixEnd([]byte(k.InstanceType)))\n\t\treturn newKey\n\t}\n\tif k.CollectionRootID != 0 {\n\t\tnewKey.CollectionRootID = k.CollectionRootID + 1\n\t\treturn newKey\n\t}\n\n\treturn newKey\n}\n\n// FieldIDAsUint extracts the Field Identifier from the Key.\n// In a Primary index, the last key path is the FieldIDAsUint.\n// This may be different in Secondary Indexes.\n// An error is returned if it can't correct convert the field to a uint32.\nfunc (k DataStoreKey) FieldIDAsUint() (uint32, error) {\n\tfieldID, err := strconv.Atoi(k.FieldID)\n\tif err != nil {\n\t\treturn 0, NewErrFailedToGetFieldIdOfKey(err)\n\t}\n\treturn uint32(fieldID), nil\n}\n\nfunc bytesPrefixEnd(b []byte) []byte {\n\tend := make([]byte, len(b))\n\tcopy(end, b)\n\tfor i := len(end) - 1; i >= 0; i-- {\n\t\tend[i] = end[i] + 1\n\t\tif end[i] != 0 {\n\t\t\treturn end[:i+1]\n\t\t}\n\t}\n\t// This statement will only be reached if the key is already a\n\t// maximal byte string (i.e. already \\xff...).\n\treturn b\n}\n\n// DecodeDataStoreKey decodes a store key into a [DataStoreKey].\nfunc DecodeDataStoreKey(data []byte) (DataStoreKey, error) {\n\tif len(data) == 0 {\n\t\treturn DataStoreKey{}, ErrEmptyKey\n\t}\n\n\tif data[0] != '/' {\n\t\treturn DataStoreKey{}, ErrInvalidKey\n\t}\n\tdata = data[1:]\n\n\tdata, colRootID, err := encoding.DecodeUvarintAscending(data)\n\tif err != nil {\n\t\treturn DataStoreKey{}, err\n\t}\n\n\tvar instanceType InstanceType\n\tif len(data) > 1 {\n\t\tif data[0] == '/' {\n\t\t\tdata = data[1:]\n\t\t}\n\t\tinstanceType = InstanceType(data[0])\n\t\tdata = data[1:]\n\t}\n\n\tconst docKeyLength int = 40\n\tvar docID string\n\tif len(data) > docKeyLength {\n\t\tif data[0] == '/' {\n\t\t\tdata = data[1:]\n\t\t}\n\t\tdocID = string(data[:docKeyLength])\n\t\tdata = data[docKeyLength:]\n\t}\n\n\tvar fieldID string\n\tif len(data) > 1 {\n\t\tif data[0] == '/' {\n\t\t\tdata = data[1:]\n\t\t}\n\t\t// Todo: This should be encoded/decoded properly in\n\t\t// https://github.com/sourcenetwork/defradb/issues/2818\n\t\tfieldID = string(data)\n\t}\n\n\treturn DataStoreKey{\n\t\tCollectionRootID: uint32(colRootID),\n\t\tInstanceType:     (instanceType),\n\t\tDocID:            docID,\n\t\tFieldID:          fieldID,\n\t}, nil\n}\n\n// EncodeDataStoreKey encodes a [*DataStoreKey] to a byte array suitable for sorting in the store.\nfunc EncodeDataStoreKey(key *DataStoreKey) []byte {\n\tvar result []byte\n\n\tif key.CollectionRootID != 0 {\n\t\tresult = encoding.EncodeUvarintAscending([]byte{'/'}, uint64(key.CollectionRootID))\n\t}\n\n\tif key.InstanceType != \"\" {\n\t\tresult = append(result, '/')\n\t\tresult = append(result, []byte(string(key.InstanceType))...)\n\t}\n\n\tif key.DocID != \"\" {\n\t\tresult = append(result, '/')\n\t\tresult = append(result, []byte(key.DocID)...)\n\t}\n\n\tif key.FieldID != \"\" {\n\t\tresult = append(result, '/')\n\t\t// Todo: This should be encoded/decoded properly in\n\t\t// https://github.com/sourcenetwork/defradb/issues/2818\n\t\tresult = append(result, []byte(key.FieldID)...)\n\t}\n\n\treturn result\n}\n","raw_issue_9":"{\n  \"fingerprints\": {\n    \"matchBasedId/v1\": \"requires login\"\n  },\n  \"locations\": [\n    {\n      \"physicalLocation\": {\n        \"artifactLocation\": {\n          \"uri\": \"internal/keys/headstore_collection.go\",\n          \"uriBaseId\": \"%SRCROOT%\"\n        },\n        \"region\": {\n          \"endColumn\": 8,\n          \"endLine\": 61,\n          \"snippet\": {\n            \"text\": \"\\troot, err := strconv.Atoi(elements[2])\\n\\tif err != nil {\\n\\t\\treturn HeadstoreColKey{}, err\\n\\t}\\n\\n\\tcid, err := cid.Decode(elements[3])\\n\\tif err != nil {\\n\\t\\treturn HeadstoreColKey{}, err\\n\\t}\\n\\n\\treturn HeadstoreColKey{\\n\\t\\t// elements[0] is empty (key has leading '/')\\n\\t\\tCollectionRoot: uint32(root),\\n\\t\\tCid:            cid,\\n\\t}, nil\"\n          },\n          \"startColumn\": 2,\n          \"startLine\": 47\n        }\n      }\n    }\n  ],\n  \"message\": {\n    \"text\": \"Downcasting or changing sign of an integer with `uint32` method\"\n  },\n  \"properties\": {},\n  \"ruleId\": \"trailofbits.go.string-to-int-signedness-cast.string-to-int-signedness-cast\",\n  \"id\": \"9\",\n  \"level\": \"warning\"\n}","internal/keys/headstore_collection.go":"// Copyright 2024 Democratized Data Foundation\n//\n// Use of this software is governed by the Business Source License\n// included in the file licenses/BSL.txt.\n//\n// As of the Change Date specified in that file, in accordance with\n// the Business Source License, use of this software will be governed\n// by the Apache License, Version 2.0, included in the file\n// licenses/APL.txt.\n\npackage keys\n\nimport (\n\t\"strconv\"\n\t\"strings\"\n\n\t\"github.com/ipfs/go-cid\"\n\tds \"github.com/ipfs/go-datastore\"\n)\n\n// HeadstoreColKey are used to store the current collection head in the headstore.\ntype HeadstoreColKey struct {\n\t// CollectionRoot is the root of the collection that this head refers to.\n\t//\n\t// Including it in the key allows easier identification of a given collection's\n\t// head.\n\tCollectionRoot uint32\n\n\t// Cid is the cid of this head block.\n\tCid cid.Cid\n}\n\nvar _ HeadstoreKey = (*HeadstoreColKey)(nil)\n\nfunc NewHeadstoreColKey(colRoot uint32) HeadstoreColKey {\n\treturn HeadstoreColKey{\n\t\tCollectionRoot: colRoot,\n\t}\n}\n\nfunc NewHeadstoreColKeyFromString(key string) (HeadstoreColKey, error) {\n\telements := strings.Split(key, \"/\")\n\tif len(elements) != 4 {\n\t\treturn HeadstoreColKey{}, ErrInvalidKey\n\t}\n\n\troot, err := strconv.Atoi(elements[2])\n\tif err != nil {\n\t\treturn HeadstoreColKey{}, err\n\t}\n\n\tcid, err := cid.Decode(elements[3])\n\tif err != nil {\n\t\treturn HeadstoreColKey{}, err\n\t}\n\n\treturn HeadstoreColKey{\n\t\t// elements[0] is empty (key has leading '/')\n\t\tCollectionRoot: uint32(root),\n\t\tCid:            cid,\n\t}, nil\n}\n\nfunc (k HeadstoreColKey) WithCid(c cid.Cid) HeadstoreKey {\n\tnewKey := k\n\tnewKey.Cid = c\n\treturn newKey\n}\n\nfunc (k HeadstoreColKey) GetCid() cid.Cid {\n\treturn k.Cid\n}\n\nfunc (k HeadstoreColKey) ToString() string {\n\tresult := HEADSTORE_COL\n\n\tif k.CollectionRoot != 0 {\n\t\tresult = result + \"/\" + strconv.Itoa(int(k.CollectionRoot))\n\t}\n\tif k.Cid.Defined() {\n\t\tresult = result + \"/\" + k.Cid.String()\n\t}\n\n\treturn result\n}\n\nfunc (k HeadstoreColKey) Bytes() []byte {\n\treturn []byte(k.ToString())\n}\n\nfunc (k HeadstoreColKey) ToDS() ds.Key {\n\treturn ds.NewKey(k.ToString())\n}\n\nfunc (k HeadstoreColKey) PrefixEnd() Walkable {\n\tnewKey := k\n\n\tif k.Cid.Defined() {\n\t\tnewKey.Cid = cid.MustParse(bytesPrefixEnd(k.Cid.Bytes()))\n\t\treturn newKey\n\t}\n\n\tif k.CollectionRoot != 0 {\n\t\tnewKey.CollectionRoot = k.CollectionRoot + 1\n\t\treturn newKey\n\t}\n\n\treturn newKey\n}\n","raw_issue_10":"{\n  \"fingerprints\": {\n    \"matchBasedId/v1\": \"requires login\"\n  },\n  \"locations\": [\n    {\n      \"physicalLocation\": {\n        \"artifactLocation\": {\n          \"uri\": \"internal/keys/systemstore_collection_root.go\",\n          \"uriBaseId\": \"%SRCROOT%\"\n        },\n        \"region\": {\n          \"endColumn\": 8,\n          \"endLine\": 60,\n          \"snippet\": {\n            \"text\": \"\\trootID, err := strconv.Atoi(keyArr[3])\\n\\tif err != nil {\\n\\t\\treturn CollectionRootKey{}, err\\n\\t}\\n\\n\\tcollectionID, err := strconv.Atoi(keyArr[4])\\n\\tif err != nil {\\n\\t\\treturn CollectionRootKey{}, err\\n\\t}\\n\\n\\treturn CollectionRootKey{\\n\\t\\tRootID:       uint32(rootID),\\n\\t\\tCollectionID: uint32(collectionID),\\n\\t}, nil\"\n          },\n          \"startColumn\": 2,\n          \"startLine\": 47\n        }\n      }\n    }\n  ],\n  \"message\": {\n    \"text\": \"Downcasting or changing sign of an integer with `uint32` method\"\n  },\n  \"properties\": {},\n  \"ruleId\": \"trailofbits.go.string-to-int-signedness-cast.string-to-int-signedness-cast\",\n  \"id\": \"10\",\n  \"level\": \"warning\"\n}","internal/keys/systemstore_collection_root.go":"// Copyright 2024 Democratized Data Foundation\n//\n// Use of this software is governed by the Business Source License\n// included in the file licenses/BSL.txt.\n//\n// As of the Change Date specified in that file, in accordance with\n// the Business Source License, use of this software will be governed\n// by the Apache License, Version 2.0, included in the file\n// licenses/APL.txt.\n\npackage keys\n\nimport (\n\t\"fmt\"\n\t\"strconv\"\n\t\"strings\"\n\n\tds \"github.com/ipfs/go-datastore\"\n)\n\n// CollectionRootKey points to nil, but the keys/prefix can be used\n// to get collections that are of a given RootID.\n//\n// It is stored in the format `/collection/root/[RootID]/[CollectionID]`.\ntype CollectionRootKey struct {\n\tRootID       uint32\n\tCollectionID uint32\n}\n\nvar _ Key = (*CollectionRootKey)(nil)\n\nfunc NewCollectionRootKey(rootID uint32, collectionID uint32) CollectionRootKey {\n\treturn CollectionRootKey{\n\t\tRootID:       rootID,\n\t\tCollectionID: collectionID,\n\t}\n}\n\n// NewCollectionRootKeyFromString creates a new [CollectionRootKey].\n//\n// It expects the key to be in the format `/collection/root/[RootID]/[CollectionID]`.\nfunc NewCollectionRootKeyFromString(key string) (CollectionRootKey, error) {\n\tkeyArr := strings.Split(key, \"/\")\n\tif len(keyArr) != 5 || keyArr[1] != COLLECTION || keyArr[2] != \"root\" {\n\t\treturn CollectionRootKey{}, ErrInvalidKey\n\t}\n\trootID, err := strconv.Atoi(keyArr[3])\n\tif err != nil {\n\t\treturn CollectionRootKey{}, err\n\t}\n\n\tcollectionID, err := strconv.Atoi(keyArr[4])\n\tif err != nil {\n\t\treturn CollectionRootKey{}, err\n\t}\n\n\treturn CollectionRootKey{\n\t\tRootID:       uint32(rootID),\n\t\tCollectionID: uint32(collectionID),\n\t}, nil\n}\n\nfunc (k CollectionRootKey) ToString() string {\n\tresult := COLLECTION_ROOT\n\n\tif k.RootID != 0 {\n\t\tresult = fmt.Sprintf(\"%s/%s\", result, strconv.Itoa(int(k.RootID)))\n\t}\n\n\tif k.CollectionID != 0 {\n\t\tresult = fmt.Sprintf(\"%s/%s\", result, strconv.Itoa(int(k.CollectionID)))\n\t}\n\n\treturn result\n}\n\nfunc (k CollectionRootKey) Bytes() []byte {\n\treturn []byte(k.ToString())\n}\n\nfunc (k CollectionRootKey) ToDS() ds.Key {\n\treturn ds.NewKey(k.ToString())\n}\n","raw_issue_11":"{\n  \"fingerprints\": {\n    \"matchBasedId/v1\": \"requires login\"\n  },\n  \"locations\": [\n    {\n      \"physicalLocation\": {\n        \"artifactLocation\": {\n          \"uri\": \"internal/keys/systemstore_collection_root.go\",\n          \"uriBaseId\": \"%SRCROOT%\"\n        },\n        \"region\": {\n          \"endColumn\": 8,\n          \"endLine\": 60,\n          \"snippet\": {\n            \"text\": \"\\tcollectionID, err := strconv.Atoi(keyArr[4])\\n\\tif err != nil {\\n\\t\\treturn CollectionRootKey{}, err\\n\\t}\\n\\n\\treturn CollectionRootKey{\\n\\t\\tRootID:       uint32(rootID),\\n\\t\\tCollectionID: uint32(collectionID),\\n\\t}, nil\"\n          },\n          \"startColumn\": 2,\n          \"startLine\": 52\n        }\n      }\n    }\n  ],\n  \"message\": {\n    \"text\": \"Downcasting or changing sign of an integer with `uint32` method\"\n  },\n  \"properties\": {},\n  \"ruleId\": \"trailofbits.go.string-to-int-signedness-cast.string-to-int-signedness-cast\",\n  \"id\": \"11\",\n  \"level\": \"warning\"\n}","raw_issue_12":"{\n  \"fingerprints\": {\n    \"matchBasedId/v1\": \"requires login\"\n  },\n  \"locations\": [\n    {\n      \"physicalLocation\": {\n        \"artifactLocation\": {\n          \"uri\": \"internal/keys/systemstore_collection_schema.go\",\n          \"uriBaseId\": \"%SRCROOT%\"\n        },\n        \"region\": {\n          \"endColumn\": 8,\n          \"endLine\": 52,\n          \"snippet\": {\n            \"text\": \"\\tcolID, err := strconv.Atoi(elements[len(elements)-1])\\n\\tif err != nil {\\n\\t\\treturn CollectionSchemaVersionKey{}, err\\n\\t}\\n\\n\\treturn CollectionSchemaVersionKey{\\n\\t\\tSchemaVersionID: elements[len(elements)-2],\\n\\t\\tCollectionID:    uint32(colID),\\n\\t}, nil\"\n          },\n          \"startColumn\": 2,\n          \"startLine\": 44\n        }\n      }\n    }\n  ],\n  \"message\": {\n    \"text\": \"Downcasting or changing sign of an integer with `uint32` method\"\n  },\n  \"properties\": {},\n  \"ruleId\": \"trailofbits.go.string-to-int-signedness-cast.string-to-int-signedness-cast\",\n  \"id\": \"12\",\n  \"level\": \"warning\"\n}","internal/keys/systemstore_collection_schema.go":"// Copyright 2024 Democratized Data Foundation\n//\n// Use of this software is governed by the Business Source License\n// included in the file licenses/BSL.txt.\n//\n// As of the Change Date specified in that file, in accordance with\n// the Business Source License, use of this software will be governed\n// by the Apache License, Version 2.0, included in the file\n// licenses/APL.txt.\n\npackage keys\n\nimport (\n\t\"fmt\"\n\t\"strconv\"\n\t\"strings\"\n\n\tds \"github.com/ipfs/go-datastore\"\n)\n\n// CollectionSchemaVersionKey points to nil, but the keys/prefix can be used\n// to get collections that are using, or have used a given schema version.\n//\n// If a collection is updated to a different schema version, the old entry(s)\n// of this key will be preserved.\n//\n// This key should be removed in https://github.com/sourcenetwork/defradb/issues/1085\ntype CollectionSchemaVersionKey struct {\n\tSchemaVersionID string\n\tCollectionID    uint32\n}\n\nvar _ Key = (*CollectionSchemaVersionKey)(nil)\n\nfunc NewCollectionSchemaVersionKey(schemaVersionId string, collectionID uint32) CollectionSchemaVersionKey {\n\treturn CollectionSchemaVersionKey{\n\t\tSchemaVersionID: schemaVersionId,\n\t\tCollectionID:    collectionID,\n\t}\n}\n\nfunc NewCollectionSchemaVersionKeyFromString(key string) (CollectionSchemaVersionKey, error) {\n\telements := strings.Split(key, \"/\")\n\tcolID, err := strconv.Atoi(elements[len(elements)-1])\n\tif err != nil {\n\t\treturn CollectionSchemaVersionKey{}, err\n\t}\n\n\treturn CollectionSchemaVersionKey{\n\t\tSchemaVersionID: elements[len(elements)-2],\n\t\tCollectionID:    uint32(colID),\n\t}, nil\n}\n\nfunc (k CollectionSchemaVersionKey) ToString() string {\n\tresult := COLLECTION_SCHEMA_VERSION\n\n\tif k.SchemaVersionID != \"\" {\n\t\tresult = result + \"/\" + k.SchemaVersionID\n\t}\n\n\tif k.CollectionID != 0 {\n\t\tresult = fmt.Sprintf(\"%s/%s\", result, strconv.Itoa(int(k.CollectionID)))\n\t}\n\n\treturn result\n}\n\nfunc (k CollectionSchemaVersionKey) Bytes() []byte {\n\treturn []byte(k.ToString())\n}\n\nfunc (k CollectionSchemaVersionKey) ToDS() ds.Key {\n\treturn ds.NewKey(k.ToString())\n}\n","raw_issue_13":"{\n  \"fingerprints\": {\n    \"matchBasedId/v1\": \"requires login\"\n  },\n  \"locations\": [\n    {\n      \"physicalLocation\": {\n        \"artifactLocation\": {\n          \"uri\": \"tools/cloud/akash/deploy.yaml\",\n          \"uriBaseId\": \"%SRCROOT%\"\n        },\n        \"region\": {\n          \"endColumn\": 10,\n          \"endLine\": 5,\n          \"snippet\": {\n            \"text\": \"  defradb:\"\n          },\n          \"startColumn\": 3,\n          \"startLine\": 5\n        }\n      }\n    }\n  ],\n  \"message\": {\n    \"text\": \"Service 'defradb' allows for privilege escalation via setuid or setgid binaries. Add 'no-new-privileges:true' in 'security_opt' to prevent this.\"\n  },\n  \"properties\": {},\n  \"ruleId\": \"yaml.docker-compose.security.no-new-privileges.no-new-privileges\",\n  \"id\": \"13\",\n  \"level\": \"warning\"\n}","tools/cloud/akash/deploy.yaml":"---\nversion: \"2.0\"\n\nservices:\n  defradb:\n    image: sourcenetwork/defradb:v0.6.0\n    args:\n      - start\n      - --url=0.0.0.0:9181\n    expose:\n      - port: 9161\n        as: 9161\n        to:\n          - global: true\n      - port: 9171\n        as: 9171\n        to:\n          - global: true\n      - port: 9181\n        as: 80\n        to:\n          - global: true\n\nprofiles:\n  compute:\n    defradb:\n      resources:\n        cpu:\n          units: 1.0\n        memory:\n          size: 1Gi\n        storage:\n          size: 1Gi\n  placement:\n    akash:\n      attributes:\n        host: akash\n      signedBy:\n        anyOf:\n          - \"akash1365yvmc4s7awdyj3n2sav7xfx76adc6dnmlx63\"\n          - \"akash18qa2a2ltfyvkyj0ggj3hkvuj6twzyumuaru9s4\"\n      pricing:\n        defradb:\n          denom: uakt\n          amount: 10000\n\ndeployment:\n  defradb:\n    akash:\n      profile: defradb\n      count: 1\n","raw_issue_14":"{\n  \"fingerprints\": {\n    \"matchBasedId/v1\": \"requires login\"\n  },\n  \"locations\": [\n    {\n      \"physicalLocation\": {\n        \"artifactLocation\": {\n          \"uri\": \"tools/cloud/akash/deploy.yaml\",\n          \"uriBaseId\": \"%SRCROOT%\"\n        },\n        \"region\": {\n          \"endColumn\": 10,\n          \"endLine\": 5,\n          \"snippet\": {\n            \"text\": \"  defradb:\"\n          },\n          \"startColumn\": 3,\n          \"startLine\": 5\n        }\n      }\n    }\n  ],\n  \"message\": {\n    \"text\": \"Service 'defradb' is running with a writable root filesystem. This may allow malicious applications to download and run additional payloads, or modify container files. If an application inside a container has to save something temporarily consider using a tmpfs. Add 'read_only: true' to this service to prevent this.\"\n  },\n  \"properties\": {},\n  \"ruleId\": \"yaml.docker-compose.security.writable-filesystem-service.writable-filesystem-service\",\n  \"id\": \"14\",\n  \"level\": \"warning\"\n}"};
+    const issues = {'0': {'language': 'YAML', 'provider_type': 'github-actions.security.github-script-injection.github-script-injection', 'severity': 'HIGH', 'provider': 'semgrep', 'nodes': [{'file': '.github/workflows/combine-bot-prs.yml', 'start': {'line': 55, 'col': 11}, 'end': {'line': 171, 'col': 16}}]}, '1': {'language': 'YAML', 'provider_type': 'github-actions.security.run-shell-injection.run-shell-injection', 'severity': 'HIGH', 'provider': 'semgrep', 'nodes': [{'file': '.github/workflows/release.yml', 'start': {'line': 46, 'col': 9}, 'end': {'line': 46, 'col': 53}}]}, '2': {'language': 'YAML', 'provider_type': 'github-actions.security.run-shell-injection.run-shell-injection', 'severity': 'HIGH', 'provider': 'semgrep', 'nodes': [{'file': '.github/workflows/release.yml', 'start': {'line': 98, 'col': 9}, 'end': {'line': 98, 'col': 53}}]}, '3': {'language': 'YAML', 'provider_type': 'github-actions.security.run-shell-injection.run-shell-injection', 'severity': 'HIGH', 'provider': 'semgrep', 'nodes': [{'file': '.github/workflows/validate-title.yml', 'start': {'line': 37, 'col': 9}, 'end': {'line': 37, 'col': 101}}]}, '4': {'language': 'GO', 'provider_type': 'go.string-to-int-signedness-cast.string-to-int-signedness-cast', 'severity': 'MEDIUM', 'provider': 'semgrep', 'nodes': [{'file': 'cli/lens_set_registry.go', 'start': {'line': 45, 'col': 4}, 'end': {'line': 50, 'col': 90}}]}, '5': {'language': 'GO', 'provider_type': 'lang.security.audit.xss.no-fprintf-to-responsewriter.no-fprintf-to-responsewriter', 'severity': 'MEDIUM', 'provider': 'semgrep', 'nodes': [{'file': 'http/handler_collection.go', 'start': {'line': 246, 'col': 12}, 'end': {'line': 246, 'col': 49}}]}, '6': {'language': 'GO', 'provider_type': 'lang.security.audit.xss.no-fprintf-to-responsewriter.no-fprintf-to-responsewriter', 'severity': 'MEDIUM', 'provider': 'semgrep', 'nodes': [{'file': 'http/handler_store.go', 'start': {'line': 349, 'col': 13}, 'end': {'line': 349, 'col': 50}}]}, '7': {'language': 'GO', 'provider_type': 'go.invalid-usage-of-modified-variable.invalid-usage-of-modified-variable', 'severity': 'MEDIUM', 'provider': 'semgrep', 'nodes': [{'file': 'internal/db/collection_index.go', 'start': {'line': 76, 'col': 3}, 'end': {'line': 79, 'col': 4}}]}, '8': {'language': 'GO', 'provider_type': 'go.string-to-int-signedness-cast.string-to-int-signedness-cast', 'severity': 'MEDIUM', 'provider': 'semgrep', 'nodes': [{'file': 'internal/keys/datastore_doc.go', 'start': {'line': 198, 'col': 2}, 'end': {'line': 202, 'col': 29}}]}, '9': {'language': 'GO', 'provider_type': 'go.string-to-int-signedness-cast.string-to-int-signedness-cast', 'severity': 'MEDIUM', 'provider': 'semgrep', 'nodes': [{'file': 'internal/keys/headstore_collection.go', 'start': {'line': 47, 'col': 2}, 'end': {'line': 61, 'col': 8}}]}, '10': {'language': 'GO', 'provider_type': 'go.string-to-int-signedness-cast.string-to-int-signedness-cast', 'severity': 'MEDIUM', 'provider': 'semgrep', 'nodes': [{'file': 'internal/keys/systemstore_collection_root.go', 'start': {'line': 47, 'col': 2}, 'end': {'line': 60, 'col': 8}}]}, '11': {'language': 'GO', 'provider_type': 'go.string-to-int-signedness-cast.string-to-int-signedness-cast', 'severity': 'MEDIUM', 'provider': 'semgrep', 'nodes': [{'file': 'internal/keys/systemstore_collection_root.go', 'start': {'line': 52, 'col': 2}, 'end': {'line': 60, 'col': 8}}]}, '12': {'language': 'GO', 'provider_type': 'go.string-to-int-signedness-cast.string-to-int-signedness-cast', 'severity': 'MEDIUM', 'provider': 'semgrep', 'nodes': [{'file': 'internal/keys/systemstore_collection_schema.go', 'start': {'line': 44, 'col': 2}, 'end': {'line': 52, 'col': 8}}]}, '13': {'language': 'YAML', 'provider_type': 'docker-compose.security.no-new-privileges.no-new-privileges', 'severity': 'MEDIUM', 'provider': 'semgrep', 'nodes': [{'file': 'tools/cloud/akash/deploy.yaml', 'start': {'line': 5, 'col': 3}, 'end': {'line': 5, 'col': 11}}]}, '14': {'language': 'YAML', 'provider_type': 'docker-compose.security.writable-filesystem-service.writable-filesystem-service', 'severity': 'MEDIUM', 'provider': 'semgrep', 'nodes': [{'file': 'tools/cloud/akash/deploy.yaml', 'start': {'line': 5, 'col': 3}, 'end': {'line': 5, 'col': 11}}]}};
+    const issueFileNodes = {"0":{".github/workflows/combine-bot-prs.yml":[[1591,6760,0]]},"1":{".github/workflows/release.yml":[[1052,1096,0]]},"2":{".github/workflows/release.yml":[[2560,2604,0]]},"3":{".github/workflows/validate-title.yml":[[849,941,0]]},"4":{"cli/lens_set_registry.go":[[1375,1560,0]]},"5":{"http/handler_collection.go":[[6455,6492,0]]},"6":{"http/handler_store.go":[[9769,9806,0]]},"7":{"internal/db/collection_index.go":[[2377,2530,0]]},"8":{"internal/keys/datastore_doc.go":[[4984,5119,0]]},"9":{"internal/keys/headstore_collection.go":[[1198,1515,0]]},"10":{"internal/keys/systemstore_collection_root.go":[[1344,1643,0]]},"11":{"internal/keys/systemstore_collection_root.go":[[1439,1643,0]]},"12":{"internal/keys/systemstore_collection_schema.go":[[1322,1563,0]]},"13":{"tools/cloud/akash/deploy.yaml":[[32,40,0]]},"14":{"tools/cloud/akash/deploy.yaml":[[32,40,0]]}};
+    const colors = [
+        '#ffdead', '#2f4f4f', '#ba55d3', '#8b0000', '#9acd32',
+        '#00008b', '#66cdaa', '#ff0000', '#ff8c00', '#ffd700',
+        '#00ff00', '#006400', '#00fa9a', '#0000ff', '#f08080',
+        '#ff00ff', '#1e90ff', '#dda0dd', '#ff1493', '#87cefa',
+    ];
+
+    let codeContainer = null;
+    let lastSastNodeIndex = 0;
+
+    [...document.querySelectorAll('.file-title')].forEach((node) => {
+        node.addEventListener('click', () => {
+            const code = node.parentNode.querySelector('.file-code');
+
+            if (code.classList.contains('visible')) {
+                code.innerHTML = '';
+                codeContainer = null;
+            } else {
+                code.innerHTML = renderFile(code.dataset.issueIndex, code.dataset.fileName);
+                codeContainer = code;
+                lastSastNodeIndex = 0;
+            }
+
+            code.classList.toggle('visible');
+            scrollToSastNode();
+        });
+    });
+
+    document.body.addEventListener('keypress', (event) => {
+        if (event.code === 'KeyA') {
+            lastSastNodeIndex--;
+            event.preventDefault();
+        }
+        if (event.code === 'KeyD') {
+            lastSastNodeIndex++;
+            event.preventDefault();
+        }
+        scrollToSastNode();
+    });
+
+    function scrollToSastNode() {
+        if (codeContainer) {
+            // sort the nodes according to the index for ease of use
+            const statNodeElems = [...codeContainer.querySelectorAll('.sast-node')].sort((a, b) => Number(a.querySelectorAll(":scope > sup")[0].textContent) - Number(b.querySelectorAll(":scope > sup")[0].textContent));
+
+            if (statNodeElems.length === 0) {
+                return;
+            }
+
+            if (lastSastNodeIndex >= statNodeElems.length) {
+                lastSastNodeIndex = 0;
+            }
+
+            if (lastSastNodeIndex < 0) {
+                lastSastNodeIndex = statNodeElems.length - 1;
+            }
+
+            const offset = statNodeElems[lastSastNodeIndex].offsetTop - codeContainer.offsetTop;
+            codeContainer.scroll({top: offset, behavior: 'smooth'});
+
+            for (let i = 0; i < statNodeElems.length; i++) {
+                statNodeElems[i].style.backgroundColor = i === lastSastNodeIndex ? '#00ff99' : '#ccffcc';
+            }
+
+            // add the tool tip to show the node index and content
+            const nodeToolTip = document.createElement('div');
+            nodeToolTip.className = 'tip';
+            nodeToolTip.id = 'nodeTip';
+            nodeContent = atob(statNodeElems[lastSastNodeIndex].querySelectorAll(":scope > cnt")[0].textContent);
+            nodeIndex = statNodeElems[lastSastNodeIndex].querySelectorAll(":scope > sup")[0].textContent;
+            nodeToolTip.innerText = nodeIndex + ': ' + nodeContent;
+            document.body.replaceChild(nodeToolTip, document.getElementById("nodeTip"));    
+        }
+    }
+
+    function escapeHTML(str) {
+        const elem = document.createElement("div");
+        elem.appendChild(document.createTextNode(str));
+        return elem.innerHTML;
+    }
+
+    function renderFile(issueIndex, fileName) {
+        let positions = [];
+
+        if (issueFileNodes.hasOwnProperty(issueIndex) && issueFileNodes[issueIndex].hasOwnProperty(fileName)) {
+            for (const [start, end, nodeIndex] of issueFileNodes[issueIndex][fileName]) {
+                positions.push(['start', start, nodeIndex]);
+                positions.push(['end', end, nodeIndex]);
+            }
+        }
+
+        positions = positions.sort((a, b) => b[1] - a[1]);
+
+        if (!fileContent.hasOwnProperty(fileName)) {
+            return 'The file is missing';
+        }
+
+        const source = fileContent[fileName];
+
+        if (source === '') {
+            return 'The file is empty';
+        }
+
+        const sourceArr = [];
+        let prevOffset = source.length;
+
+        for (const [tag, offset, nodeIndex] of positions) {
+            sourceArr.push(escapeHTML(source.substring(offset, prevOffset)));
+
+            if (tag === 'start') {
+                sourceArr.push(`<span class="sast-node" style="border-color: ${colors[nodeIndex % colors.length]};">`);
+            } else if (tag === 'end') {
+                const node = issueFileNodes[issueIndex][fileName].find((a) => a[2] === nodeIndex);
+                const cntCont = escapeHTML(fileContent[fileName].substring(node[0], node[1]));
+                const cntContEscaped = btoa(escapeHTML(cntCont));  // encode content to avoid \n messing up split and line numers
+                sourceArr.push(`<cnt hidden>${cntContEscaped}</cnt><sup>${nodeIndex}</sup></span>`);
+            }
+
+            prevOffset = offset;
+        }
+
+        sourceArr.push(escapeHTML(source.substring(0, prevOffset)));
+
+        return sourceArr
+            .reverse()
+            .join('')
+            .split('\n')
+            .map((line, number) => {
+                return `<label class="unselectable">${String(number + 1).padEnd(6, ' ')} </label>${line}`;
+            })
+            .join('\n');
+    }
+</script>
+</html>
